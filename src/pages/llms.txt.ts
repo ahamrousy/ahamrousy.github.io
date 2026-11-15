@@ -52,7 +52,7 @@ programmes are hands-on first, run on the participants' own material.
 - **Languages**: Arabic, English
 - **Contact**: ${contact.email} · WhatsApp ${contact.whatsappDisplay} · ${contact.linkedin}
 - **Track record**: 65 executives trained at Kahraba (Egypt’s largest private-sector power generation and distribution company) across three runs of a 16-hour, Microsoft Copilot-focused AI Foundation Workshop, rated 4.8/5; plus a separate eight-hour Claude Cowork & Fable 5 session for the CEO and nine senior managers; a two-day AI for Business Strategy workshop for Engineering Export Council of Egypt member companies; "Mastering AI for Smarter Teaching" for Cairo University FEPS faculty, with Logic Consulting
-- **Other public work**: host of the sports-transformation podcast عاش يا وحش (3aash Ya Wa7sh), one completed season; endurance athlete (triathlon, open-water swimming)
+- **Other public work**: host of the sports-transformation podcast عاش يا وحش (3aash Ya Wa7sh), one completed season; founder of the free 3aash Ya Wa7sh community initiative in Egypt, which helps people who do not exercise get started (${SITE_URL}/3aash-ya-wa7sh/ — its own summary: ${SITE_URL}/3aash-ya-wa7sh/llms.txt); endurance athlete (triathlon, open-water swimming)
 
 ## Courses
 
