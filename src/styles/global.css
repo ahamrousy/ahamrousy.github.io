@@ -1186,8 +1186,11 @@ html[dir='rtl'] .btn--ghost:hover::after {
    infinite marquee. The 1px gap is the grid background showing through, so the
    cells share hairlines instead of each drawing its own border. */
 .logo-wall {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
+  /* Flex rather than grid: a short final row would otherwise leave empty
+     cells showing the container's hairline colour as grey blocks. Flex items
+     grow to fill the row instead, so the wall always ends flush. */
+  display: flex;
+  flex-wrap: wrap;
   gap: 1px;
   margin: 0;
   padding: 0;
@@ -1200,6 +1203,7 @@ html[dir='rtl'] .btn--ghost:hover::after {
 .logo-wall__item {
   display: grid;
   place-items: center;
+  flex: 1 1 8.5rem;
   padding: var(--space-m) var(--space-s);
   min-height: 6.5rem;
   background: var(--paper);
@@ -1222,10 +1226,8 @@ html[dir='rtl'] .btn--ghost:hover::after {
   opacity: 1;
 }
 @media (max-width: 30rem) {
-  .logo-wall {
-    grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr));
-  }
   .logo-wall__item {
+    flex-basis: 7rem;
     min-height: 5.25rem;
     padding: var(--space-s) var(--space-2xs);
   }

@@ -310,6 +310,7 @@ export const badges = [
  * actually worked with.
  */
 export const logoWall = [
+  { name: 'Orange Egypt', file: 'images/logos/orange.svg' },
   { name: 'Vodafone', file: 'images/logos/vodafone.svg' },
   { name: 'Kahraba', file: 'images/logos/kahraba.png' },
   { name: 'USAID', file: 'images/logos/usaid.png' },
