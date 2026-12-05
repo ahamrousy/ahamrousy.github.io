@@ -1182,110 +1182,58 @@ html[dir='rtl'] .btn--ghost:hover::after {
   font-variant-numeric: tabular-nums;
 }
 
-/* Logo marquee. Two identical sets; the track slides exactly one set width
-   (-50%), so the loop is seamless. Spacing lives inside each item rather
-   than as a gap, otherwise the halfway point would be off by one gap. */
-.logo-marquee-wrap {
-  position: relative;
-}
-.logo-marquee {
-  overflow: hidden;
-  background: var(--paper);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-l);
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
-  mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
-}
-.logo-marquee__track {
-  display: flex;
-  width: max-content;
-  animation: menova-marquee 48s linear infinite;
-}
-.logo-marquee__set {
-  display: flex;
+/* Clients wall. A static grid, every mark visible at once — this replaced an
+   infinite marquee. The 1px gap is the grid background showing through, so the
+   cells share hairlines instead of each drawing its own border. */
+.logo-wall {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
+  gap: 1px;
   margin: 0;
   padding: 0;
   list-style: none;
+  background: var(--line);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  overflow: hidden;
 }
-.logo-marquee__item {
+.logo-wall__item {
   display: grid;
   place-items: center;
-  padding: var(--space-m) clamp(1.5rem, 3vw, 2.75rem);
+  padding: var(--space-m) var(--space-s);
   min-height: 6.5rem;
+  background: var(--paper);
 }
-.logo-marquee__item img {
-  height: 2.35rem;
+/* max-height with auto width scales every mark to the same optical weight
+   without ever changing its proportions. */
+.logo-wall__item img {
+  max-height: 2.35rem;
+  max-width: 100%;
   width: auto;
-  max-width: none;
+  height: auto;
+  object-fit: contain;
   opacity: 0.92;
-  transition: opacity 0.3s var(--ease-power3), transform 0.3s var(--ease-power3);
+  transition: opacity 0.25s var(--ease-power3);
 }
-.logo-marquee__item img[data-portrait] {
-  height: 3.6rem;
+.logo-wall__item img[data-portrait] {
+  max-height: 3.6rem;
 }
-.logo-marquee__item:hover img {
+.logo-wall__item:hover img {
   opacity: 1;
-  transform: scale(1.06);
 }
-.logo-marquee:hover .logo-marquee__track,
-.logo-marquee:focus-within .logo-marquee__track,
-.logo-marquee-wrap.is-paused .logo-marquee__track {
-  animation-play-state: paused;
-}
-@keyframes menova-marquee {
-  to {
-    transform: translate3d(-50%, 0, 0);
+@media (max-width: 30rem) {
+  .logo-wall {
+    grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr));
   }
-}
-/* In Arabic the sets lay out right to left, so the loop runs the other way. */
-html[dir='rtl'] .logo-marquee__track {
-  animation-name: menova-marquee-rtl;
-}
-@keyframes menova-marquee-rtl {
-  to {
-    transform: translate3d(50%, 0, 0);
+  .logo-wall__item {
+    min-height: 5.25rem;
+    padding: var(--space-s) var(--space-2xs);
   }
-}
-.logo-marquee__toggle {
-  margin-block-start: var(--space-2xs);
-  margin-inline-start: auto;
-  display: flex;
-  min-height: 24px;
-  padding: 0.2rem 0.7rem;
-  font: inherit;
-  font-size: var(--step--1);
-  color: var(--ink-3);
-  background: transparent;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  cursor: pointer;
-}
-.logo-marquee__toggle:hover {
-  color: var(--ink);
-  border-color: var(--ink-3);
 }
 
 @media (prefers-reduced-motion: reduce) {
   .split .w {
     animation: none;
-  }
-  /* No motion: the marquee becomes a static, wrapped wall of logos. */
-  .logo-marquee {
-    -webkit-mask-image: none;
-    mask-image: none;
-  }
-  .logo-marquee__track {
-    animation: none;
-    width: auto;
-    justify-content: center;
-  }
-  .logo-marquee__set {
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-  .logo-marquee__set[aria-hidden='true'],
-  .logo-marquee__toggle {
-    display: none;
   }
 }
 

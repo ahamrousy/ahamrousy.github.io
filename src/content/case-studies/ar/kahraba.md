@@ -22,7 +22,7 @@ summary: >-
   وباوربوينت وتيمز وPower Automate، على مناقصات كهرباء وموازناتها ومستنداتها الفعلية. وقيّمها
   المشاركون بـ4.8 من 5.
 updated: 2026-08-27
-order: 1
+order: 5
 photos:
   - src: images/case-studies/kahraba-1.webp
     width: 1280

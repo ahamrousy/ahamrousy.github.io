@@ -22,7 +22,7 @@ summary: >-
   Copilot workshop across Word, Excel, Outlook, PowerPoint, Teams and Power Automate, run on
   Kahraba's own tenders, budgets and documents. Participants rated it 4.8 out of 5.
 updated: 2026-08-27
-order: 1
+order: 5
 photos:
   - src: images/case-studies/kahraba-1.webp
     width: 1280

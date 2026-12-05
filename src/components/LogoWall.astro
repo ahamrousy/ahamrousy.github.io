@@ -15,15 +15,19 @@ const { lang, heading } = Astro.props;
 const t = useTranslations(lang);
 
 /**
- * "As taught at" credibility strip, as an infinite marquee.
+ * "As taught at" credibility strip — a static wall, every mark visible at once.
  *
- * The marks have very different proportions, so their intrinsic dimensions
- * are read from the files at build time. With width and height on every
- * <img>, the browser reserves each logo's exact width before it loads — a
- * moving strip of unsized images would shift as they arrive.
+ * This used to be an infinite marquee. It is deliberately not one any more: a
+ * buyer checking whether you have worked with anyone like them should not have
+ * to wait for a logo to scroll past, and a moving strip hides as much as it
+ * shows. Nothing here animates, nothing scrolls, nothing is behind an
+ * interaction.
  *
- * The second set exists only to make the loop seamless: it is aria-hidden
- * with empty alt text, so assistive tech announces each organisation once.
+ * The marks have very different proportions, so their intrinsic dimensions are
+ * read from the files at build time. With width and height on every <img> the
+ * browser reserves the right box before the file arrives, which keeps CLS at
+ * zero; `max-height` with `width: auto` then scales each mark without ever
+ * distorting it.
  */
 const logos = await Promise.all(
   logoWall.map(async (logo) => {
@@ -35,11 +39,6 @@ const logos = await Promise.all(
     }
   }),
 );
-
-const labels =
-  lang === 'ar'
-    ? { pause: 'إيقاف حركة الشعارات', play: 'تشغيل حركة الشعارات' }
-    : { pause: 'Pause logos', play: 'Play logos' };
 ---
 
 <section class="section section--tight section--tinted" aria-labelledby="logos-heading">
@@ -48,36 +47,23 @@ const labels =
       <h2 id="logos-heading">{heading ?? t('heading.logos')}</h2>
       <p class="muted">{t('note.logos')}</p>
     </div>
-    <div class="logo-marquee-wrap">
-      <div class="logo-marquee">
-        <div class="logo-marquee__track">
-          {
-            [false, true].map((duplicate) => (
-              <ul class="logo-marquee__set" role="list" aria-hidden={duplicate ? 'true' : undefined}>
-                {logos.map((logo) => (
-                  <li class="logo-marquee__item">
-                    <img
-                      src={asset(logo.file)}
-                      alt={duplicate ? '' : logo.name}
-                      width={logo.width}
-                      height={logo.height}
-                      data-portrait={logo.file.includes('cairo-university') ? '' : undefined}
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </li>
-                ))}
-              </ul>
-            ))
-          }
-        </div>
-      </div>
-      {/* Revealed by src/scripts/motion.ts; without JavaScript there is
-          nothing to pause, because the strip is CSS-only and still moves —
-          hover and keyboard focus pause it in that case. */}
-      <button type="button" class="logo-marquee__toggle" data-pause={labels.pause} data-play={labels.play} hidden>
-        {labels.pause}
-      </button>
-    </div>
+
+    <ul class="logo-wall" role="list">
+      {
+        logos.map((logo) => (
+          <li class="logo-wall__item">
+            <img
+              src={asset(logo.file)}
+              alt={logo.name}
+              width={logo.width}
+              height={logo.height}
+              data-portrait={logo.file.includes('cairo-university') ? '' : undefined}
+              loading="lazy"
+              decoding="async"
+            />
+          </li>
+        ))
+      }
+    </ul>
   </div>
 </section>

@@ -20,7 +20,7 @@ summary: >-
   وGCSE-F على توليف الأبحاث، وأعادت تصميم التكليفات لعالم يملك فيه الطلاب الذكاء الاصطناعي، وفوَّضت
   إعداد المقررات إلى Claude Cowork، وأسندت المحتوى التدريسي إلى مصادر الكلية نفسها عبر NotebookLM.
 updated: 2026-08-27
-order: 4
+order: 8
 photos:
   - src: images/case-studies/feps-logic.webp
     width: 1539

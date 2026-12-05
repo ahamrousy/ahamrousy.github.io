@@ -22,7 +22,7 @@ summary: >-
   world where students have AI, delegated course preparation to Claude Cowork, and grounded
   teaching content in the faculty's own sources with NotebookLM.
 updated: 2026-08-27
-order: 4
+order: 8
 photos:
   - src: images/case-studies/feps-logic.webp
     width: 1539

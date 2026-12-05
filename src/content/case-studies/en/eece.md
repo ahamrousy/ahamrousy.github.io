@@ -21,7 +21,7 @@ summary: >-
   Aspiration; day two locked strategy, tactics with an export track including INCOTERMS, a 90-day
   roadmap with RACI, and a balanced scorecard, closing with an AI-assisted executive strategy deck.
 updated: 2026-08-27
-order: 3
+order: 7
 photos:
   - src: images/case-studies/eece.webp
     width: 1280
