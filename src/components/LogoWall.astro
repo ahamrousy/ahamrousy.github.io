@@ -33,9 +33,12 @@ const logos = await Promise.all(
   logoWall.map(async (logo) => {
     try {
       const meta = await sharp(path.join(process.cwd(), 'public', logo.file)).metadata();
-      return { ...logo, width: meta.width, height: meta.height };
+      // A square or portrait mark set to the same height as a wide wordmark
+      // reads as much smaller, so it gets the taller cap.
+      const tall = !!meta.width && !!meta.height && meta.height / meta.width > 0.55;
+      return { ...logo, width: meta.width, height: meta.height, tall };
     } catch {
-      return { ...logo, width: undefined, height: undefined };
+      return { ...logo, width: undefined, height: undefined, tall: false };
     }
   }),
 );
@@ -57,7 +60,7 @@ const logos = await Promise.all(
               alt={logo.name}
               width={logo.width}
               height={logo.height}
-              data-portrait={logo.file.includes('cairo-university') ? '' : undefined}
+              data-portrait={logo.tall ? '' : undefined}
               loading="lazy"
               decoding="async"
             />
