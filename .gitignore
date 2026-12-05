@@ -29,3 +29,7 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+
+# Raw source material for website updates (decks, unprocessed photos).
+# Processed assets live in public/images/; the originals stay out of the repo.
+new website updates/

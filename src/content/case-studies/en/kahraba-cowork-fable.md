@@ -19,7 +19,7 @@ summary: >-
   economics, set the data boundary for a power company handling sensitive commercial data, and build directorate
   skills and scheduled tasks — ending with a live bid/no-bid tender analysis with cited clauses.
 updated: 2026-08-27
-order: 2
+order: 6
 logo:
   src: images/logos/kahraba.png
   alt: Kahraba — Egypt's largest private-sector power company

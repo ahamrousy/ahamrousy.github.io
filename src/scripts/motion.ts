@@ -23,7 +23,6 @@ const GROUPS = [
   'main .faq',
   'main .spec',
   'main .wide-photo',
-  'main .logo-marquee-wrap',
   'main .cta-band .container',
 ].join(',');
 
@@ -133,20 +132,8 @@ function countUpStats() {
 }
 
 /** Moving content must be pausable (WCAG 2.2.2) — hover alone is not enough. */
-function marqueeToggles() {
-  for (const btn of document.querySelectorAll<HTMLButtonElement>('.logo-marquee__toggle')) {
-    const wrap = btn.closest('.logo-marquee-wrap');
-    if (!wrap) continue;
-    btn.hidden = false;
-    btn.addEventListener('click', () => {
-      const paused = wrap.classList.toggle('is-paused');
-      btn.textContent = (paused ? btn.dataset.play : btn.dataset.pause) ?? '';
-    });
-  }
-}
 
 if (!reduceMotion && 'IntersectionObserver' in window) {
   revealOnScroll();
   countUpStats();
-  marqueeToggles();
 }
