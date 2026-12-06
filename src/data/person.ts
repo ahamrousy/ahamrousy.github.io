@@ -311,6 +311,8 @@ export const badges = [
  */
 export const logoWall = [
   { name: 'Orange Egypt', file: 'images/logos/orange.svg' },
+  { name: 'PDC Group', file: 'images/logos/pdc-group.png' },
+  { name: 'Azhar Dream', file: 'images/logos/azhar-dream.png' },
   { name: 'Vodafone', file: 'images/logos/vodafone.svg' },
   { name: 'Kahraba', file: 'images/logos/kahraba.png' },
   { name: 'USAID', file: 'images/logos/usaid.png' },
