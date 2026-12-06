@@ -1,0 +1,185 @@
+# SEO / AEO / GEO master plan — ahmedamrousy.com
+
+**Owner:** Ahmed Amrousy · **Baseline measured:** 6 December 2026 · **Source:** Google Search
+Console (`sc-domain:ahmedamrousy.com`), 30 days to 6 Dec 2026, read via Windsor.
+
+This is the single task tracker. It does **not** duplicate the twelve documents already in
+`docs/strategy/`, the two audits in `reports/`, or the three datasets in `research/` — those hold
+the standing strategy and the question and competitor databases. This file holds what is wrong
+right now, who it belongs to, and whether it has been verified fixed.
+
+---
+
+## 1. Executive summary
+
+**The site is not technically broken, and more technical work will not move it.** Three audits have
+now confirmed clean indexation, valid schema on every page, zero broken links, 100/100 on
+accessibility, best practices and SEO, and reciprocal bilingual hreflang across 78 URLs. That work
+is done.
+
+**Growth is real and fast.** In the 26 days since the last baseline:
+
+| Metric | 10 Nov | 6 Dec | Change |
+|---|---|---|---|
+| Impressions | 32 | **184** | ×5.75 |
+| Clicks | 2 | **11** | ×5.5 |
+| Distinct queries | 2 | **10** | ×5 |
+| Countries | 13 | **40** | ×3 |
+| Pages surfacing | 18 | **32** | ×1.8 |
+
+**But the shape of that growth is the whole problem.** Every commercial query the site is now
+eligible for ranks between position 63 and 97:
+
+| Query | Impressions | Position |
+|---|---|---|
+| generative ai for business ksa | 7 | **89.6** |
+| ai for hr workshop riyadh | 6 | **97.2** |
+| ai strategy session for business | 3 | **89.7** |
+| ai consultant egypt | 1 | **89** |
+| ai for business training egypt | 1 | **91** |
+| ai consultancy egypt | 1 | **84** |
+| كورسات ai في مصر | 1 | **66** |
+| corporate training alexandria | 1 | **63** |
+
+Position 85 is not a content problem. Pages that rank 85 are indexed, relevant and understood —
+they are simply outweighed. The only queries where the site wins are ones with no competition:
+`pocab` (6.8), `ahmad amroush` (1.0), and the brand itself.
+
+**Diagnosis, unchanged across three audits but now proven rather than inferred: the constraint is
+off-site authority, not on-site quality.** The priorities below are weighted accordingly — the
+Critical and High blocks are mostly not code.
+
+**One reversal.** The previous roadmap's P1 was a new `/method/pocab/` page. The data now shows
+`pocab` is already split between two pages (`/insights/pocab-vs-gcse-f` at 6.25 and `/method` at
+7.33). A third page would make a two-way cannibalisation three-way. Task T-01 consolidates instead.
+
+---
+
+## 2. Team structure
+
+Ten specialist roles, as briefed. In practice one operator works the backlog; the roles define
+whose lens each task is judged by, and they are named in the Specialist column so nothing falls
+between seats.
+
+| # | Role | Standing brief on this site |
+|---|---|---|
+| 1 | Technical SEO Director | Holds the line. Audits are clean — defend that, do not re-litigate it |
+| 2 | On-Page SEO | Cannibalisation, titles, internal links, intent match per URL |
+| 3 | Semantic / Topical Authority | Topic clusters, entity relationships, pillar structure |
+| 4 | AEO | Direct answers, FAQ quality, snippet and AI Overview eligibility |
+| 5 | GEO & AI visibility | Entity corroboration, citation-worthiness, AI platform measurement |
+| 6 | Content & Editorial | Depth on the queries that already have impressions |
+| 7 | Digital PR & Backlinks | **The critical path.** Referring domains for the position-85 problem |
+| 8 | UX & CRO | 11 clicks must convert; contact path, proof, trust |
+| 9 | Competitor & Keyword Intel | Who outranks us at 85 and why |
+| 10 | Analytics & QA | Baselines, verification, regression catching |
+
+---
+
+## 3. Audit scope and what is already covered
+
+| Area | Status | Where |
+|---|---|---|
+| Technical SEO | **Audited, clean** | `reports/website-aeo-geo-audit.md` §3 |
+| Core Web Vitals | **Measured** — EN 99–100, AR 94–98 | same, §18 |
+| Schema | **Audited** — 350 nodes, 0 invalid | `npm run seo` |
+| Hreflang / i18n | **Audited** | `docs/strategy/BILINGUAL-WEBSITE-ARCHITECTURE.md` |
+| Competitors | **Researched, 14 verified** | `research/competitor-analysis.csv` |
+| Question database | **53 rows, 17 with measured data** | `research/ai-training-questions.csv` |
+| AI visibility prompt set | **Written, never run** | `research/ai-visibility-test-set.csv` |
+| Backlink profile | **Never audited — no tool access** | gap |
+| Keyword volume / difficulty | **Never measured — no tool access** | gap |
+| Copilot / AI citations | **Never read** — Bing AI Performance exists | gap |
+
+---
+
+## 4. The backlog
+
+Priority: **C** critical · **H** high · **M** medium · **L** low.
+Status: Pending · In progress · Done · **Verified**.
+
+### Critical — the position-85 problem
+
+| ID | Specialist | Cat | Issue | Implementation | Depends | Status | Verification |
+|---|---|---|---|---|---|---|---|
+| T-01 | On-Page | SEO | `pocab` split across two pages (8 impr @6.25, 6 impr @7.33), neither wins | Make `/insights/pocab-vs-gcse-f/` the canonical answer; `/method/` links to it with exact anchor text; no third page | — | **Done** | `pocab` position in GSC after 30 days |
+| T-02 | Digital PR | SEO | Near-zero referring domains. Root cause of every position-85 query | LinkedIn website field; AUC instructor bio link; Nile Air page link | Ahmed | Pending | Referring domains in GSC → Links |
+| T-03 | GEO | GEO | Entity uncorroborated off-site | Google Scholar, ORCID, Wikidata — in that order, Wikidata last (needs references first) | T-02 | Pending | `sameAs` count; name-query SERP |
+| T-04 | Analytics | All | No backlink data at all | Authorise Ahrefs via `/mcp`, or connect `ahrefs` in Windsor | Ahmed | Blocked | Audit runs |
+| T-05 | GEO | GEO | Copilot citations never read, though Bing now exposes them | Open Bing WMT → **AI Performance (BETA)**, record baseline | Ahmed | Pending | Screenshot / figures logged here |
+
+### High
+
+| ID | Specialist | Cat | Issue | Implementation | Depends | Status | Verification |
+|---|---|---|---|---|---|---|---|
+| T-06 | Content | SEO | `generative ai for business ksa` — 7 impr @89.6, best non-brand query, thin coverage | Deepen the Saudi geo page on generative-AI-for-business specifically, not geography | — | Pending | Position < 40 |
+| T-07 | Content | SEO | `ai for hr workshop riyadh` — 6 impr @97, no HR angle anywhere | HR/L&D section on the Saudi page; no new URL | — | Pending | Position < 50 |
+| T-08 | On-Page | SEO | `/corporate-ai-training-saudi-arabia` 17 impr @76 vs Egypt 27 @40.5 | Diagnose the gap against the Egypt page; Saudi lacks local proof | T-06 | Pending | Position parity with Egypt |
+| T-09 | Content | AEO | `ai consultant egypt` / `ai consultancy egypt` @84–89. Site sells training, not consulting | Decide: serve the intent honestly or ignore it. Do not fake a consulting offer | Ahmed | Pending | Decision recorded |
+| T-10 | Digital PR | SEO | Absent from the listicles buyers shortlist from | Request inclusion — Edstellar and similar. Honest requests only | — | Pending | Listing live |
+| T-11 | Content | SEO | Testimonials: four documented engagements, zero attributable quotes | Ask Kahraba, EECE, Logic Consulting, Orange | Ahmed | Pending | Quote published with name and title |
+| T-12 | GEO | GEO | AI visibility baseline never run; 24-prompt set ready | Run it, record in `research/ai-visibility-test-set.csv` | Ahmed | Pending | Rows populated |
+| T-13 | Content | SEO | Five unconfirmed facts on live case studies | Confirm; build already lists them | Ahmed | Pending | `check-seo-lengths` todo count → 0 |
+| T-14 | UX/CRO | CRO | 11 clicks, conversion path unmeasured | GA4 reconnection or event check on contact/WhatsApp | T-15 | Pending | Conversion events firing |
+| T-15 | Analytics | All | GA4 disconnected to free the Windsor free-tier slot | Upgrade Windsor, or alternate GSC/GA4 monthly | Ahmed | Pending | Both readable |
+
+### Medium
+
+| ID | Specialist | Cat | Issue | Implementation | Depends | Status | Verification |
+|---|---|---|---|---|---|---|---|
+| T-16 | Content | AEO | Case studies carry no `Article` node, unlike insights | Add `Article` to `CaseStudyDetail` | — | Pending | Rich Results Test |
+| T-17 | Semantic | GEO | Four new engagements not in the topical map | Link them into related courses and geo pages | — | Pending | Internal links present |
+| T-18 | On-Page | SEO | `/courses/ai-for-business-strategy` 4 impr @81 while siblings sit 3–8 | Diagnose: likely competing with the EECE case study | — | Pending | Position < 20 |
+| T-19 | Content | SEO | `corporate training alexandria` @63 — a city with no page | Judge demand before building. Likely add Alexandria to the Egypt page, not a new URL | — | Pending | Decision recorded |
+| T-20 | Content | SEO | `كورسات ai في مصر` @66 — Arabic commercial intent, under-served | Strengthen Arabic course-catalogue copy for this phrasing | — | Pending | Position < 30 |
+| T-21 | AEO | AEO | Featured-snippet eligibility never assessed | Audit the 48 FAQ pages for direct-answer formatting | — | Pending | Snippet appearance |
+| T-22 | Technical | SEO | Arabic pages 94–98 vs English 99–100; four font files | Decide whether to drop the Arabic 600 weight (~45 KB) — design call | Ahmed | Pending | Lighthouse ≥ 99 |
+| T-23 | Content | GEO | Three logos still missing from the clients wall | PDC asset; Al-Azhar vs Azhar Dream decision | Ahmed | Pending | Wall shows all |
+| T-24 | GEO | GEO | YouTube item labelled "national television"; channel is جروب الماميز | Confirm provenance; correct the label if wrong | Ahmed | Pending | Label matches source |
+| T-25 | Competitor | SEO | Who actually occupies positions 1–10 on the eight commercial queries? | Manual SERP capture for each | — | Pending | Recorded per query |
+
+### Low / experimental
+
+| ID | Specialist | Cat | Issue | Implementation | Depends | Status | Verification |
+|---|---|---|---|---|---|---|---|
+| T-26 | Content | AEO | Tool comparison (ChatGPT/Claude/Gemini/Copilot) | High value, ages fast. Only with a visible review date | — | Pending | Published + dated |
+| T-27 | Semantic | SEO | Momken for Her — public profile not yet researched | Public research only. No contact, per instruction | — | Pending | Findings recorded |
+| T-28 | Content | SEO | Speaking history and podcast episode list still empty | Needs Ahmed's facts | Ahmed | Pending | Pages populated |
+| T-29 | Analytics | All | Search volume unmeasured on 51 question rows | Semrush API units | Ahmed | Blocked | Rows populated |
+| T-30 | Technical | SEO | IndexNow submissions never confirmed as accepted | Bing WMT → IndexNow panel | Ahmed | Pending | Submission log seen |
+
+---
+
+## 5. Required access
+
+| Need | Unlocks | Who |
+|---|---|---|
+| **Ahrefs** (`/mcp` authorise, or Windsor `ahrefs`) | T-04, T-25 — the backlink audit the critical path depends on | Ahmed |
+| **Bing AI Performance** screenshot | T-05, T-30 — the only Copilot citation data that exists | Ahmed |
+| **Semrush API units** | T-29 — real volume and difficulty | Ahmed |
+| **Windsor paid tier** (free = 1 source) | T-15 — GSC and GA4 together | Ahmed |
+| Logo assets, Al-Azhar decision | T-23 | Ahmed |
+
+Nothing in the Critical block is blocked on tooling. T-02 and T-03 are emails and profile fields.
+
+---
+
+## 6. Roadmap
+
+**Weeks 1–2 — authority, not code.** T-02, T-03, T-05, T-11. These address the position-85 problem
+at its root. Nothing else in this plan matters as much.
+
+**Weeks 3–4 — the eight commercial queries.** T-06 to T-09, T-18, T-20. Deepen the pages that
+already have impressions rather than adding new ones.
+
+**Month 2 — measurement and proof.** T-04, T-12, T-15, T-25. Then re-measure against §1.
+
+**Month 3 — consolidate.** T-16, T-17, T-21, T-26. Re-run this audit in full and rewrite §1.
+
+---
+
+## 7. Changelog
+
+| Date | Change |
+|---|---|
+| 2026-12-06 | Plan created. Baseline recorded. T-01 implemented and awaiting verification. |
