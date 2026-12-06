@@ -106,7 +106,7 @@ Status: Pending · In progress · Done · **Verified**.
 | T-02 | Digital PR | SEO | Near-zero referring domains. Root cause of every position-85 query | Two routes only: the LinkedIn profile Website field, and the AUC instructor bio link. **Nile Air is out of scope — see §5a** | Ahmed | In progress (AUC requested, not yet live) | Referring domains in GSC → Links |
 | T-03 | GEO | GEO | Entity uncorroborated off-site | Google Scholar, ORCID, Wikidata — in that order, Wikidata last (needs references first) | T-02 | Pending | `sameAs` count; name-query SERP |
 | T-04 | Analytics | All | No backlink data at all | Authorise Ahrefs via `/mcp`, or connect `ahrefs` in Windsor | Ahmed | Blocked | Audit runs |
-| T-05 | GEO | GEO | Copilot citations never read, though Bing now exposes them | Open Bing WMT → **AI Performance (BETA)**, record baseline | Ahmed | Pending | Screenshot / figures logged here |
+| T-05 | GEO | GEO | Copilot citations never read | Read 6 Dec 2026: **0 citations, 0 cited pages** over the 3-month window (8 Sep – 6 Dec). Flat zero, not a partial reading | Ahmed | **Done — baseline recorded** | Re-read monthly; first non-zero is the signal |
 
 ### High
 
@@ -134,8 +134,8 @@ Status: Pending · In progress · Done · **Verified**.
 | T-20 | Content | SEO | `كورسات ai في مصر` @66 — Arabic commercial intent, under-served | Strengthen Arabic course-catalogue copy for this phrasing | — | Pending | Position < 30 |
 | T-21 | AEO | AEO | Featured-snippet eligibility never assessed | Audit the 48 FAQ pages for direct-answer formatting | — | Pending | Snippet appearance |
 | T-22 | Technical | SEO | Arabic pages 94–98 vs English 99–100; four font files | Decide whether to drop the Arabic 600 weight (~45 KB) — design call | Ahmed | Pending | Lighthouse ≥ 99 |
-| T-23 | Content | GEO | Three logos still missing from the clients wall | PDC asset; Al-Azhar vs Azhar Dream decision | Ahmed | Pending | Wall shows all |
-| T-24 | GEO | GEO | YouTube item labelled "national television"; channel is جروب الماميز | Confirm provenance; correct the label if wrong | Ahmed | Pending | Label matches source |
+| T-23 | Content | GEO | Three logos missing from the clients wall | Orange (official SVG), PDC Group (official green icon — every wordmark on their site is white on transparent and invisible on a light cell), Azhar Dream (lifted from the events own branded frame). Wall now carries 14 | — | **Done** | 14 marks render, 7+7, none broken |
+| T-24 | GEO | GEO | YouTube label questioned | Ahmed confirmed 6 Dec it was broadcast television. جروب الماميز appears nowhere on the site — it is only the channel hosting the clip. No change needed | — | **Verified** | Label matches source |
 | T-25 | Competitor | SEO | Who actually occupies positions 1–10 on the eight commercial queries? | Manual SERP capture for each | — | Pending | Recorded per query |
 
 ### Low / experimental
@@ -192,3 +192,4 @@ already have impressions rather than adding new ones.
 | Date | Change |
 |---|---|
 | 2026-12-06 | Plan created. Baseline recorded. T-01 implemented and awaiting verification. |
+| 2026-12-06 | T-05 Copilot baseline read: zero citations. T-23 logos complete (14 marks). T-24 resolved — TV label confirmed accurate. Ministry session topic confirmed and that case study filled out. |
