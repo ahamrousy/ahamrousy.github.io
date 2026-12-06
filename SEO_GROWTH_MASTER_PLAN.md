@@ -103,7 +103,7 @@ Status: Pending · In progress · Done · **Verified**.
 | ID | Specialist | Cat | Issue | Implementation | Depends | Status | Verification |
 |---|---|---|---|---|---|---|---|
 | T-01 | On-Page | SEO | `pocab` split across two pages (8 impr @6.25, 6 impr @7.33), neither wins | Make `/insights/pocab-vs-gcse-f/` the canonical answer; `/method/` links to it with exact anchor text; no third page | — | **Done** | `pocab` position in GSC after 30 days |
-| T-02 | Digital PR | SEO | Near-zero referring domains. Root cause of every position-85 query | LinkedIn website field; AUC instructor bio link; Nile Air page link | Ahmed | Pending | Referring domains in GSC → Links |
+| T-02 | Digital PR | SEO | Near-zero referring domains. Root cause of every position-85 query | Two routes only: the LinkedIn profile Website field, and the AUC instructor bio link. **Nile Air is out of scope — see §5a** | Ahmed | In progress (AUC requested, not yet live) | Referring domains in GSC → Links |
 | T-03 | GEO | GEO | Entity uncorroborated off-site | Google Scholar, ORCID, Wikidata — in that order, Wikidata last (needs references first) | T-02 | Pending | `sameAs` count; name-query SERP |
 | T-04 | Analytics | All | No backlink data at all | Authorise Ahrefs via `/mcp`, or connect `ahrefs` in Windsor | Ahmed | Blocked | Audit runs |
 | T-05 | GEO | GEO | Copilot citations never read, though Bing now exposes them | Open Bing WMT → **AI Performance (BETA)**, record baseline | Ahmed | Pending | Screenshot / figures logged here |
@@ -149,6 +149,15 @@ Status: Pending · In progress · Done · **Verified**.
 | T-30 | Technical | SEO | IndexNow submissions never confirmed as accepted | Bing WMT → IndexNow panel | Ahmed | Pending | Submission log seen |
 
 ---
+
+## 5a. Standing constraints
+
+- **Nile Air is not to be approached, and no Nile Air email address is to be used, for any
+  link-building, outreach or contact purpose.** Instruction from Ahmed, 6 Dec 2026. His Nile Air
+  role stays on the site as a credential; it is not a channel. Any future backlink plan must route
+  around it rather than re-propose it.
+- The site contact address is the AUC one already in src/site.config.ts. No Nile Air address
+  appears anywhere in the repository, and none should be added.
 
 ## 5. Required access
 
