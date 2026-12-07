@@ -105,7 +105,7 @@ Status: Pending · In progress · Done · **Verified**.
 | T-01 | On-Page | SEO | `pocab` split across two pages (8 impr @6.25, 6 impr @7.33), neither wins | Make `/insights/pocab-vs-gcse-f/` the canonical answer; `/method/` links to it with exact anchor text; no third page | — | **Done** | `pocab` position in GSC after 30 days |
 | T-02 | Digital PR | SEO | Near-zero referring domains. Root cause of every position-85 query | Two routes only: the LinkedIn profile Website field, and the AUC instructor bio link. **Nile Air is out of scope — see §5a** | Ahmed | In progress (AUC requested, not yet live) | Referring domains in GSC → Links |
 | T-03 | GEO | GEO | Entity uncorroborated off-site | Google Scholar, ORCID, Wikidata — in that order, Wikidata last (needs references first) | T-02 | Pending | `sameAs` count; name-query SERP |
-| T-04 | Analytics | All | No backlink data at all | Authorise Ahrefs via `/mcp`, or connect `ahrefs` in Windsor | Ahmed | Blocked | Audit runs |
+| T-04 | Analytics | All | No backlink data | Ahrefs connected 7 Dec. Free plan: Site Explorer is locked ("Insufficient plan"), but the public Domain Rating endpoint works. **DR measured: 0** — see §4a | — | **Done, partially** | DR > 0 |
 | T-05 | GEO | GEO | Copilot citations never read | Read 6 Dec 2026: **0 citations, 0 cited pages** over the 3-month window (8 Sep – 6 Dec). Flat zero, not a partial reading | Ahmed | **Done — baseline recorded** | Re-read monthly; first non-zero is the signal |
 
 ### High
@@ -159,6 +159,66 @@ Status: Pending · In progress · Done · **Verified**.
 - The site contact address is the AUC one already in src/site.config.ts. No Nile Air address
   appears anywhere in the repository, and none should be added.
 
+
+## 4a. Domain Rating — measured 7 December 2026
+
+Source: Ahrefs public Domain Rating endpoint (free tier, no API units consumed). DR is a
+0–100 log scale of backlink authority. It is the cleanest single explanation of the position-85
+problem.
+
+**ahmedamrousy.com: DR 0.0**
+
+### Who outranks you, and by how much
+
+| Competitor | DR |
+|---|---|
+| edstellar.com (directory/listicle) | **65** |
+| leoron.com (GCC institute) | **51** |
+| glomacs.com (GCC provider) | **38** |
+| edudelphi.com (Egypt) | **30** |
+| cls-learning.com | 0 |
+
+A DR 0 site does not outrank a DR 51 site on a commercial query, however good the page is. This is
+the whole of the diagnosis, now quantified rather than inferred.
+
+### Link targets, ranked by what they would actually move
+
+| Target | DR | Relationship | Status |
+|---|---|---|---|
+| **aucegypt.edu / business.aucegypt.edu** | **76** | Executive Education Instructor | Requested, not live. **Highest value available** |
+| **asu.edu.eg** (Ain Shams) | **69** | DBA candidate | **Not yet pursued — second .edu, overlooked until now** |
+| alxafrica.com | 67 | Runs Cairo HR/L&D events | Not pursued |
+| **guc.edu.eg** | **57** | MBA alumnus | **Not yet pursued — alumni page** |
+| nileair.com | 56 | Head of Marketing & PR | **Excluded by instruction — see §5a** |
+| egyptinnovate.com | 40 | Egyptian ecosystem directory | Not pursued |
+| momkenforher.com | 3.9 | Course instructor | Low value; research only, no contact |
+| pdcgrp.com | 3.2 | Webinar organiser | Low value, but a natural ask |
+
+### Owned profiles worth completing
+
+These pass little or no direct equity — most are nofollow — but they corroborate the entity, and
+answer engines read them.
+
+| Platform | DR | Status |
+|---|---|---|
+| linkedin.com | 99 | Website field added 6 Dec |
+| trustpilot.com | 94 | Not present |
+| medium.com / substack.com | 94 | Not present — a syndication option for existing articles |
+| researchgate.net | 93 | Present, in `sameAs` |
+| crunchbase.com | 91 | Not present |
+| wikidata.org | 90 | Not present. Needs references first |
+
+**The finding that changes the plan:** two universities besides AUC — Ain Shams at DR 69 and GUC at
+DR 57 — have a genuine, documented relationship with Ahmed and have never been approached. Both
+routinely publish doctoral-candidate and alumni pages. That is two more `.edu`-class links that
+were not on any previous list.
+
+### What the free Ahrefs plan does not give
+
+Referring-domain lists, backlink audits, organic keyword exports, competitor keyword gaps and
+rank tracking all return `Insufficient plan`. Upgrading unlocks T-25 and a real link-gap analysis;
+Domain Rating alone is enough to prioritise, not enough to audit.
+
 ## 5. Required access
 
 | Need | Unlocks | Who |
@@ -192,4 +252,5 @@ already have impressions rather than adding new ones.
 | Date | Change |
 |---|---|
 | 2026-12-06 | Plan created. Baseline recorded. T-01 implemented and awaiting verification. |
+| 2026-12-07 | Ahrefs connected. DR measured: ahmedamrousy.com 0 vs competitors 30-65. Link targets ranked in §4a; Ain Shams (DR 69) and GUC (DR 57) identified as unpursued .edu routes. |
 | 2026-12-06 | T-05 Copilot baseline read: zero citations. T-23 logos complete (14 marks). T-24 resolved — TV label confirmed accurate. Ministry session topic confirmed and that case study filled out. |
