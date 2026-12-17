@@ -55,6 +55,58 @@ Critical and High blocks are mostly not code.
 
 ---
 
+## 1a. December baseline — measured 17 December 2026
+
+Source: Search Console via Windsor, 30 days to 17 Dec. **This is the baseline to measure against.**
+
+| Metric | 10 Nov | 7 Dec | **17 Dec** |
+|---|---|---|---|
+| Impressions | 32 | 184 | **267** |
+| Clicks | 2 | 11 | **18** |
+| Distinct queries | 2 | 10 | **13** |
+| Countries | 13 | 40 | **49** |
+| Domain Rating | — | 0 | **0** |
+| Copilot citations | — | 0 | 0 |
+
+### Egypt works; the Gulf does not
+
+| Country | Impressions | Clicks | Avg position |
+|---|---|---|---|
+| **Egypt** | 117 | **17** | 18.1 |
+| United States | 28 | 0 | 11.3 |
+| **Saudi Arabia** | 18 | 0 | **67.1** |
+| UAE | 11 | 0 | 41.2 |
+| United Kingdom | 9 | 0 | 41.7 |
+| Kuwait | 4 | 0 | 39.5 |
+
+Egypt converts at **14.5%** (17 clicks on 117 impressions). Where the site ranks, people click — so
+titles and descriptions are not the problem. The Gulf geo pages are indexed and eligible but buried
+behind LEORON (DR 50) and GLOMACS (DR 37).
+
+### Queries that moved without a single new link
+
+| Query | 7 Dec | 17 Dec |
+|---|---|---|
+| ai for business training egypt | 2 impr @ 85.5 | **11 impr @ 51.7** |
+| corporate training alexandria | 2 @ 53.5 | **10 @ 42.1** |
+| pocab | 10 @ 6.8 | **29 @ 7.9** |
+| generative ai for business ksa | 7 @ 89.6 | 7 @ 89.6 |
+| ai for hr workshop riyadh | 6 @ 97.2 | 5 @ 97.4 |
+
+New this period: `منوفا` (Arabic brand search) at position 10, `ai marketing automation mena`,
+`customised training mena`.
+
+**The nuance this adds to the diagnosis.** Two queries climbed substantially with DR still at 0 —
+one by 34 positions. Google is growing confident in a maturing site independently of backlinks. But
+the climb stops at 42-97: nothing reaches page one except uncontested terms. Both things are true,
+and the ceiling is still link-bound.
+
+### Open anomaly
+
+`pocab`: 29 impressions, position 7.9, **zero clicks** — while Egypt converts at 14.5% overall.
+Either the average masks a wide spread, or SERP features are taking the clicks. Needs a manual look
+at the live SERP.
+
 ## 2. Team structure
 
 Ten specialist roles, as briefed. In practice one operator works the backlog; the roles define
