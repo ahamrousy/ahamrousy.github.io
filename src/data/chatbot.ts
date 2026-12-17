@@ -182,8 +182,8 @@ export const intents: Intent[] = [
       ar: ['حجز', 'احجز', 'تواصل', 'اتصال', 'ايميل', 'مكالمة', 'متاح', 'موعد', 'ميعاد'],
     },
     answer: {
-      en: 'The fastest route is WhatsApp — Ahmed replies personally, usually the same day. You can also email ahmedamrousy@aucegypt.edu with your team size, city and preferred dates.',
-      ar: 'أسرع وسيلة هي واتساب — يردّ أحمد بنفسه، وعادةً في نفس اليوم. ويمكنك أيضًا مراسلته على ahmedamrousy@aucegypt.edu مع ذكر عدد المشاركين والمدينة والتواريخ المفضلة.',
+      en: 'The fastest route is WhatsApp — Ahmed replies personally, usually the same day. You can also email ahmed@ahmedamrousy.com with your team size, city and preferred dates.',
+      ar: 'أسرع وسيلة هي واتساب — يردّ أحمد بنفسه، وعادةً في نفس اليوم. ويمكنك أيضًا مراسلته على ahmed@ahmedamrousy.com مع ذكر عدد المشاركين والمدينة والتواريخ المفضلة.',
     },
     links: [{ key: 'contact', label: { en: 'Contact page', ar: 'صفحة التواصل' } }],
   },

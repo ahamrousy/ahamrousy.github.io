@@ -102,7 +102,7 @@ faqs:
   - q: How much does the AI for Business course cost?
     a: >-
       Pricing depends on team size, seniority, duration and city, so every programme is quoted
-      individually. Send the team size and your objective to ahmedamrousy@aucegypt.edu and you will
+      individually. Send the team size and your objective to ahmed@ahmedamrousy.com and you will
       receive a written proposal with agenda, duration and price within two working days.
   - q: Can the course be delivered online?
     a: >-

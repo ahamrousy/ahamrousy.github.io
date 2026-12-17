@@ -107,7 +107,7 @@ faqs:
   - q: What does it cost?
     a: >-
       Every programme is scoped and quoted individually against team size, seniority and city. Email
-      ahmedamrousy@aucegypt.edu with your team size and objective for a written proposal within two
+      ahmed@ahmedamrousy.com with your team size and objective for a written proposal within two
       working days.
 ---
 
