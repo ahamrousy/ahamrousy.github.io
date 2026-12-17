@@ -17,7 +17,7 @@ export const BASE = '/';
 
 /** Contact + social. Used in the UI, the chatbot, and Person/Organization JSON-LD. */
 export const contact = {
-  email: 'ahmedamrousy@aucegypt.edu',
+  email: 'ahmed@ahmedamrousy.com',
   /** International format, digits only — this is what wa.me expects. */
   whatsappNumber: '201001240186',
   /** Human-readable, used in visible text and tel: links. */

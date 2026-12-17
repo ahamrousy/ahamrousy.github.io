@@ -68,7 +68,7 @@ export const pages: Record<string, Localised<PageCopy>> = {
         },
         {
           q: 'How much does Menova training cost?',
-          a: 'Every programme is scoped to the client, so pricing depends on team size, seniority, duration and city. Send the team size and objective to ahmedamrousy@aucegypt.edu and you receive a written proposal — agenda, duration and price — within two working days.',
+          a: 'Every programme is scoped to the client, so pricing depends on team size, seniority, duration and city. Send the team size and objective to ahmed@ahmedamrousy.com and you receive a written proposal — agenda, duration and price — within two working days.',
         },
         {
           q: 'What makes Menova different from other AI training providers?',
@@ -116,7 +116,7 @@ export const pages: Record<string, Localised<PageCopy>> = {
         },
         {
           q: 'كم تكلفة التدريب؟',
-          a: 'يُفصَّل كل برنامج على مقاس الجهة، ولذلك يعتمد السعر على عدد المشاركين ومستواهم والمدة والمدينة. أرسل عدد المشاركين وهدفك إلى ahmedamrousy@aucegypt.edu ويصلك عرض مكتوب — أجندة ومدة وسعر — خلال يومَي عمل.',
+          a: 'يُفصَّل كل برنامج على مقاس الجهة، ولذلك يعتمد السعر على عدد المشاركين ومستواهم والمدة والمدينة. أرسل عدد المشاركين وهدفك إلى ahmed@ahmedamrousy.com ويصلك عرض مكتوب — أجندة ومدة وسعر — خلال يومَي عمل.',
         },
         {
           q: 'ما الذي يميّز مِنوفا عن غيرها؟',
@@ -170,7 +170,7 @@ export const pages: Record<string, Localised<PageCopy>> = {
         },
         {
           q: 'Is Ahmed Amrousy available for keynotes and workshops?',
-          a: 'Yes. He speaks at conferences, universities and corporate events on AI adoption, AI strategy and the future of managerial work, in Arabic or English. Enquiries go to ahmedamrousy@aucegypt.edu.',
+          a: 'Yes. He speaks at conferences, universities and corporate events on AI adoption, AI strategy and the future of managerial work, in Arabic or English. Enquiries go to ahmed@ahmedamrousy.com.',
         },
         {
           q: 'What else does Ahmed Amrousy do?',
@@ -216,7 +216,7 @@ export const pages: Record<string, Localised<PageCopy>> = {
         },
         {
           q: 'هل يقدّم أحمد عمروسي محاضرات وورشًا؟',
-          a: 'نعم. يتحدث في المؤتمرات والجامعات وفعاليات الشركات عن تبنّي الذكاء الاصطناعي واستراتيجيته ومستقبل العمل الإداري، بالعربية أو الإنجليزية. والاستفسارات على ahmedamrousy@aucegypt.edu.',
+          a: 'نعم. يتحدث في المؤتمرات والجامعات وفعاليات الشركات عن تبنّي الذكاء الاصطناعي واستراتيجيته ومستقبل العمل الإداري، بالعربية أو الإنجليزية. والاستفسارات على ahmed@ahmedamrousy.com.',
         },
         {
           q: 'ماذا يعمل أيضًا؟',
@@ -381,7 +381,7 @@ export const pages: Record<string, Localised<PageCopy>> = {
         },
         {
           q: 'How do I invite Ahmed Amrousy to speak?',
-          a: 'Email ahmedamrousy@aucegypt.edu with the event, date, audience and format, or send a message on WhatsApp. A media kit with approved biographies and titles is on the About page.',
+          a: 'Email ahmed@ahmedamrousy.com with the event, date, audience and format, or send a message on WhatsApp. A media kit with approved biographies and titles is on the About page.',
         },
       ],
     },
@@ -408,7 +408,7 @@ export const pages: Record<string, Localised<PageCopy>> = {
         },
         {
           q: 'كيف أدعو أحمد عمروسي للتحدث؟',
-          a: 'راسل ahmedamrousy@aucegypt.edu بتفاصيل الفعالية والتاريخ والجمهور والصيغة، أو أرسل رسالة على واتساب. والملف الصحفي بالسِّيَر والألقاب المعتمدة موجود في صفحة «نبذة».',
+          a: 'راسل ahmed@ahmedamrousy.com بتفاصيل الفعالية والتاريخ والجمهور والصيغة، أو أرسل رسالة على واتساب. والملف الصحفي بالسِّيَر والألقاب المعتمدة موجود في صفحة «نبذة».',
         },
       ],
     },
@@ -481,7 +481,7 @@ export const pages: Record<string, Localised<PageCopy>> = {
       eyebrow: 'Schedule a call',
       title: 'Schedule a call',
       summary:
-        'Pick a date and time below and the request goes straight to Ahmed on WhatsApp — he confirms in the chat, usually the same day. Calls run by phone or online (Zoom, Teams or Meet), in Arabic or English. For a written training proposal instead, use the form or email ahmedamrousy@aucegypt.edu.',
+        'Pick a date and time below and the request goes straight to Ahmed on WhatsApp — he confirms in the chat, usually the same day. Calls run by phone or online (Zoom, Teams or Meet), in Arabic or English. For a written training proposal instead, use the form or email ahmed@ahmedamrousy.com.',
       faqs: [
         {
           q: 'How do I schedule a call with Ahmed Amrousy?',
@@ -489,7 +489,7 @@ export const pages: Record<string, Localised<PageCopy>> = {
         },
         {
           q: 'How do I request a proposal?',
-          a: 'Email ahmedamrousy@aucegypt.edu or message on WhatsApp with your organisation, team size and seniority, preferred language, city and dates, and your objective. A written proposal with agenda, duration and price follows within two working days.',
+          a: 'Email ahmed@ahmedamrousy.com or message on WhatsApp with your organisation, team size and seniority, preferred language, city and dates, and your objective. A written proposal with agenda, duration and price follows within two working days.',
         },
         {
           q: 'How quickly does Ahmed reply?',
@@ -516,7 +516,7 @@ export const pages: Record<string, Localised<PageCopy>> = {
       eyebrow: 'احجز مكالمة',
       title: 'احجز مكالمة',
       summary:
-        'اختر التاريخ والوقت أدناه ويصل الطلب مباشرةً إلى أحمد على واتساب — ويؤكده في المحادثة، عادةً في نفس اليوم. تُجرى المكالمات هاتفيًا أو أونلاين (زووم أو تيمز أو ميت)، بالعربية أو الإنجليزية. ولطلب عرض تدريبي مكتوب، استخدم النموذج أو راسل ahmedamrousy@aucegypt.edu.',
+        'اختر التاريخ والوقت أدناه ويصل الطلب مباشرةً إلى أحمد على واتساب — ويؤكده في المحادثة، عادةً في نفس اليوم. تُجرى المكالمات هاتفيًا أو أونلاين (زووم أو تيمز أو ميت)، بالعربية أو الإنجليزية. ولطلب عرض تدريبي مكتوب، استخدم النموذج أو راسل ahmed@ahmedamrousy.com.',
       faqs: [
         {
           q: 'كيف أحجز مكالمة مع أحمد عمروسي؟',
@@ -524,7 +524,7 @@ export const pages: Record<string, Localised<PageCopy>> = {
         },
         {
           q: 'كيف أطلب عرضًا؟',
-          a: 'راسل ahmedamrousy@aucegypt.edu أو أرسل على واتساب مع ذكر الجهة وعدد المشاركين ومستواهم ولغة التقديم المفضلة والمدينة والتواريخ وهدفك. ويصلك عرض مكتوب بالأجندة والمدة والسعر خلال يومَي عمل.',
+          a: 'راسل ahmed@ahmedamrousy.com أو أرسل على واتساب مع ذكر الجهة وعدد المشاركين ومستواهم ولغة التقديم المفضلة والمدينة والتواريخ وهدفك. ويصلك عرض مكتوب بالأجندة والمدة والسعر خلال يومَي عمل.',
         },
         {
           q: 'كم يستغرق الرد؟',

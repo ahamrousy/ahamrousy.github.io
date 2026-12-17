@@ -100,7 +100,7 @@ faqs:
       formats suit mixed groups.
   - q: How much does the course cost?
     a: >-
-      Pricing depends on the group and format. Send your details to ahmedamrousy@aucegypt.edu or
+      Pricing depends on the group and format. Send your details to ahmed@ahmedamrousy.com or
       message on WhatsApp for a written proposal within two working days.
 ---
 

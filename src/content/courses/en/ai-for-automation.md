@@ -104,7 +104,7 @@ faqs:
   - q: What does it cost?
     a: >-
       Pricing is set per client against team size, duration and city. Email
-      ahmedamrousy@aucegypt.edu with your department size and the processes you have in mind for a
+      ahmed@ahmedamrousy.com with your department size and the processes you have in mind for a
       written proposal within two working days.
 ---
 

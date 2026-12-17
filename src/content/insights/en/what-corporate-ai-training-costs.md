@@ -61,7 +61,7 @@ faqs:
     a: >-
       Per programme, against group size, seniority, duration and city. Travel and accommodation are
       quoted separately and charged at cost. Egyptian clients are invoiced in EGP by an Egyptian
-      entity. Send those four details to ahmedamrousy@aucegypt.edu and a written proposal with
+      entity. Send those four details to ahmed@ahmedamrousy.com and a written proposal with
       agenda, duration and price comes back within two working days.
 ---
 
@@ -186,7 +186,7 @@ Lead time is typically two to three weeks from proposal to delivery, and program
 Ahmed personally rather than by associates.
 
 Send the group size, their seniority, the number of days and the city to
-[ahmedamrousy@aucegypt.edu](mailto:ahmedamrousy@aucegypt.edu) and a written proposal — agenda,
+[ahmed@ahmedamrousy.com](mailto:ahmed@ahmedamrousy.com) and a written proposal — agenda,
 duration and price — comes back within two working days.
 
 If you are still deciding what to buy rather than what to pay, the companion piece to this one is

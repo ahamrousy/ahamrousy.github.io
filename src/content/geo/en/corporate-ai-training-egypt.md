@@ -80,7 +80,7 @@ faqs:
   - q: How much does corporate AI training cost in Egypt?
     a: >-
       Pricing is per programme and depends on team size, seniority, duration and location. Send the
-      team size and objective to ahmedamrousy@aucegypt.edu for a written proposal with agenda,
+      team size and objective to ahmed@ahmedamrousy.com for a written proposal with agenda,
       duration and price within two working days.
   - q: How far in advance should we book?
     a: >-

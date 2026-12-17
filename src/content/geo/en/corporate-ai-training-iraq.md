@@ -83,7 +83,7 @@ faqs:
   - q: How much does corporate AI training cost in Iraq?
     a: >-
       Pricing depends on team size, seniority, duration and format, with travel quoted separately
-      and charged at cost. Email ahmedamrousy@aucegypt.edu with your team size and preferred dates
+      and charged at cost. Email ahmed@ahmedamrousy.com with your team size and preferred dates
       for a written proposal within two working days.
 ---
 

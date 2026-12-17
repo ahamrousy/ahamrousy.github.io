@@ -122,7 +122,7 @@ faqs:
       exercise begins.
   - q: How much does the workshop cost?
     a: >-
-      The flagship workshop is scoped per organisation. Email ahmedamrousy@aucegypt.edu with your
+      The flagship workshop is scoped per organisation. Email ahmed@ahmedamrousy.com with your
       leadership team size, sector and preferred dates for a written proposal with agenda, duration
       and price within two working days.
 ---

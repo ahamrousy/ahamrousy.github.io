@@ -77,7 +77,7 @@ faqs:
   - q: How much does corporate AI training cost in Saudi Arabia?
     a: >-
       Pricing depends on team size, seniority, duration and city, with travel quoted separately.
-      Email ahmedamrousy@aucegypt.edu with your team size, city and preferred dates for a written
+      Email ahmed@ahmedamrousy.com with your team size, city and preferred dates for a written
       proposal within two working days.
   - q: Our team has no technical background. Will this work for them?
     a: >-

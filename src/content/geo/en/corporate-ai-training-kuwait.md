@@ -74,7 +74,7 @@ faqs:
   - q: How much does corporate AI training cost in Kuwait?
     a: >-
       Pricing depends on team size, seniority, duration and format, with travel quoted separately.
-      Email ahmedamrousy@aucegypt.edu with your team size and preferred dates for a written proposal
+      Email ahmed@ahmedamrousy.com with your team size and preferred dates for a written proposal
       within two working days.
 ---
 

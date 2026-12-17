@@ -103,7 +103,7 @@ faqs:
       term time.
   - q: What does it cost for an academic institution?
     a: >-
-      Every programme is quoted individually. Email ahmedamrousy@aucegypt.edu with the number of
+      Every programme is quoted individually. Email ahmed@ahmedamrousy.com with the number of
       faculty, the departments involved and your preferred dates for a written proposal within two
       working days.
 ---
