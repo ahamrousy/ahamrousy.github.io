@@ -1,0 +1,264 @@
+---
+import type { Locale } from '~/site.config';
+import { asset, path } from '~/i18n/routing';
+import { copy } from '~/data/pages';
+import { person } from '~/data/person';
+import { entriesFor } from '~/i18n/content';
+import { graph, personSchema, organizationSchema, breadcrumbSchema, faqSchema } from '~/lib/schema';
+import { useTranslations } from '~/i18n/ui';
+
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import Breadcrumbs from '~/components/Breadcrumbs.astro';
+import PageHeader from '~/components/PageHeader.astro';
+import Faq from '~/components/Faq.astro';
+import CtaBand from '~/components/CtaBand.astro';
+
+interface Props {
+  lang: Locale;
+}
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+const c = copy('trainingInAction', lang);
+
+const crumbs = [{ name: t('nav.home'), key: '' }];
+
+/**
+ * The visual proof page.
+ *
+ * Every photograph here is a real engagement, and each one links to the case
+ * study that documents it — so the gallery is evidence rather than decoration.
+ * Nothing is invented to fill a slot: the list is built from the case studies
+ * that actually carry photographs, so it grows when a new engagement is added
+ * and never shows a placeholder.
+ */
+const cases = await entriesFor('caseStudies', lang);
+const engagementPhotos = cases
+  .filter((entry) => (entry.data.photos ?? []).length > 0)
+  .sort((a, b) => (a.data.order ?? 99) - (b.data.order ?? 99))
+  .flatMap((entry) => {
+    const slug = entry.id.split('/')[1];
+    return (entry.data.photos ?? []).map((photo) => ({
+      src: photo.src,
+      width: photo.width,
+      height: photo.height,
+      caption: photo.caption ?? entry.data.title,
+      client: entry.data.client,
+      href: `case-studies/${slug}`,
+    }));
+  });
+
+/** Teaching photographs that belong to no single engagement. */
+const generalPhotos = [
+  {
+    src: 'images/teaching-session.webp',
+    width: 1200,
+    height: 900,
+    caption:
+      lang === 'ar'
+        ? 'ختام جلسة تدريبية مع المشاركين'
+        : 'The close of a session, with the participants',
+  },
+  {
+    src: 'images/teaching-at-auc.webp',
+    width: 1200,
+    height: 800,
+    caption:
+      lang === 'ar'
+        ? 'التدريس في التعليم التنفيذي بالجامعة الأمريكية بالقاهرة'
+        : 'Teaching executive education at the American University in Cairo',
+  },
+  {
+    src: 'images/giving-talks.webp',
+    width: 1200,
+    height: 800,
+    caption: lang === 'ar' ? 'محاضرة أمام جمهور' : 'Speaking to an audience',
+  },
+];
+
+const videoId = 'SzcTls2LhVM';
+
+const jsonLd = graph([
+  personSchema(lang),
+  organizationSchema(lang),
+  breadcrumbSchema([...crumbs, { name: c.title, key: 'training-in-action' }], lang),
+  {
+    '@type': 'VideoObject',
+    name: person.otherWork.television.label[lang],
+    description: person.otherWork.television.description[lang],
+    thumbnailUrl: [new URL(asset('images/media/tv-interview.webp'), Astro.site).href],
+    embedUrl: `https://www.youtube-nocookie.com/embed/${videoId}`,
+    contentUrl: person.otherWork.television.url,
+    uploadDate: '2026-01-01',
+  },
+  faqSchema(c.faqs ?? []),
+]);
+---
+
+<BaseLayout
+  lang={lang}
+  routeKey="training-in-action"
+  title={c.seoTitle}
+  description={c.metaDescription}
+  jsonLd={jsonLd}
+>
+  <Breadcrumbs lang={lang} crumbs={crumbs} current={c.title} />
+  <PageHeader lang={lang} eyebrow={c.eyebrow} title={c.title} summary={c.summary} />
+
+  {/* ── On television ───────────────────────────────────────────────────── */}
+  <section class="section section--tight" aria-labelledby="video-heading">
+    <div class="container container--narrow">
+      <div class="section-head">
+        <h2 id="video-heading">{lang === 'ar' ? 'على التلفزيون' : 'On television'}</h2>
+        <p class="muted">{person.otherWork.television.description[lang]}</p>
+      </div>
+
+      {/* Nothing from YouTube loads until the visitor hovers or clicks, so the
+          page costs no third-party request on arrival. Hover plays muted —
+          audio without asking is hostile — and a click opens it with sound.
+          Touch devices and reduced-motion users get the click path only. */}
+      <div
+        class="video-embed"
+        data-video={videoId}
+        data-label={lang === 'ar' ? 'شغّل الفيديو' : 'Play the video'}
+      >
+        <button type="button" class="video-embed__trigger">
+          <img
+            src={asset('images/media/tv-interview.webp')}
+            alt={person.otherWork.television.label[lang]}
+            width="800"
+            height="450"
+            loading="lazy"
+            decoding="async"
+          />
+          <span class="video-embed__play" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>
+          </span>
+          <span class="visually-hidden">{person.otherWork.television.label[lang]}</span>
+        </button>
+      </div>
+
+      <p class="muted" style="margin-block-start:0.75rem;font-size:var(--step--1)">
+        {
+          lang === 'ar'
+            ? 'يبدأ التشغيل عند المرور بالمؤشر بلا صوت، والنقر يفتحه بالصوت.'
+            : 'Hover to preview without sound; click to play with audio.'
+        }
+      </p>
+    </div>
+  </section>
+
+  {/* ── The gallery ─────────────────────────────────────────────────────── */}
+  <section class="section section--tinted" aria-labelledby="gallery-heading">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="gallery-heading">{lang === 'ar' ? 'من داخل القاعات' : 'Inside the room'}</h2>
+        <p class="lede">
+          {
+            lang === 'ar'
+              ? 'كل صورة من مشروع تدريب حقيقي، وكل واحدة تقود إلى دراسة الحالة التي توثّقه.'
+              : 'Every photograph is a real engagement, and each one leads to the case study that documents it.'
+          }
+        </p>
+      </div>
+
+      <div class="proof-grid">
+        {
+          engagementPhotos.map((photo) => (
+            <a class="proof-tile" href={path(photo.href, lang)}>
+              <img
+                src={asset(photo.src)}
+                alt={photo.caption}
+                width={photo.width}
+                height={photo.height}
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="proof-tile__body">
+                <strong>{photo.client}</strong>
+                <span>{photo.caption}</span>
+              </span>
+            </a>
+          ))
+        }
+        {
+          generalPhotos.map((photo) => (
+            <figure class="proof-tile proof-tile--static">
+              <img
+                src={asset(photo.src)}
+                alt={photo.caption}
+                width={photo.width}
+                height={photo.height}
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption class="proof-tile__body">
+                <span>{photo.caption}</span>
+              </figcaption>
+            </figure>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <Faq lang={lang} faqs={c.faqs ?? []} />
+  <CtaBand lang={lang} />
+</BaseLayout>
+
+<script>
+  /**
+   * Lite YouTube embed. The iframe is created on first hover (muted) or on
+   * click (with sound) — never on page load, so no YouTube request is made
+   * unless the visitor asks for one. youtube-nocookie keeps it cookie-free
+   * until playback.
+   */
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  for (const box of document.querySelectorAll<HTMLElement>('.video-embed')) {
+    const id = box.dataset.video;
+    if (!id) continue;
+
+    const mount = (muted: boolean) => {
+      if (box.querySelector('iframe')) return;
+      const params = new URLSearchParams({
+        autoplay: '1',
+        rel: '0',
+        modestbranding: '1',
+        playsinline: '1',
+      });
+      if (muted) {
+        params.set('mute', '1');
+        params.set('controls', '0');
+      }
+      const frame = document.createElement('iframe');
+      frame.src = `https://www.youtube-nocookie.com/embed/${id}?${params}`;
+      frame.title = box.dataset.label ?? 'Video';
+      frame.allow = 'accelerometer; autoplay; encrypted-media; picture-in-picture';
+      frame.allowFullscreen = true;
+      frame.loading = 'lazy';
+      box.append(frame);
+      box.classList.add('is-playing');
+    };
+
+    if (finePointer && !reduced) {
+      let timer: number | undefined;
+      box.addEventListener('mouseenter', () => {
+        // A short delay stops a cursor crossing the tile from firing a request.
+        timer = window.setTimeout(() => mount(true), 220);
+      });
+      box.addEventListener('mouseleave', () => {
+        window.clearTimeout(timer);
+        if (box.classList.contains('is-sound')) return;
+        box.querySelector('iframe')?.remove();
+        box.classList.remove('is-playing');
+      });
+    }
+
+    box.querySelector('.video-embed__trigger')?.addEventListener('click', () => {
+      box.querySelector('iframe')?.remove();
+      box.classList.add('is-sound');
+      mount(false);
+    });
+  }
+</script>

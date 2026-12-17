@@ -118,6 +118,17 @@ export async function allRoutes(): Promise<RouteRecord[]> {
       },
     },
     {
+      key: 'training-in-action',
+      lastmod: SITE_UPDATED,
+      priority: 0.8,
+      changefreq: 'monthly',
+      title: { en: 'Training in action', ar: 'التدريب على أرض الواقع' },
+      description: {
+        en: 'Photographs from real engagements, each linked to its case study, plus the television appearance.',
+        ar: 'صور من مشروعات حقيقية، كل منها مرتبط بدراسة حالته، ومعها الظهور التلفزيوني.',
+      },
+    },
+    {
       key: 'speaking',
       lastmod: SITE_UPDATED,
       priority: 0.7,

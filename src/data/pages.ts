@@ -309,6 +309,54 @@ export const pages: Record<string, Localised<PageCopy>> = {
   },
 
   // ─────────────────────────────────────────────────────────── Speaking ────
+  trainingInAction: {
+    en: {
+      seoTitle: 'Training in Action — Ahmed Amrousy | Menova',
+      metaDescription:
+        'Photographs from real Menova AI training engagements across Egypt, and Ahmed Amrousy speaking about AI on television. Every image links to its case study.',
+      eyebrow: 'Proof',
+      title: 'Training in action',
+      summary:
+        'Photographs from real engagements — Kahraba, the Engineering Export Council of Egypt, Cairo University, Orange Egypt, the Ministry of Youth and Sports — each one linked to the case study that documents what was delivered and what changed. Plus Ahmed Amrousy on television, explaining how to use AI tools well. Nothing here is a stock image.',
+      faqs: [
+        {
+          q: 'Are these photographs from real training sessions?',
+          a: 'Yes. Every photograph on this page is from a documented engagement, and each one links to the case study that records the client, the programme, the audience and the outcome. No stock photography is used anywhere on this site.',
+        },
+        {
+          q: 'Can I see what was actually delivered in each session?',
+          a: 'Yes — click any photograph. The case study behind it sets out the challenge, the approach session by session, and what participants left with.',
+        },
+        {
+          q: 'Can Menova deliver the same session for my team?',
+          a: 'Yes. Programmes are delivered on-site or live online across Egypt, Iraq, Saudi Arabia, the UAE, Qatar, Kuwait and Oman, in Arabic or English. Send your team size, their seniority and your preferred dates for a written proposal within two working days.',
+        },
+      ],
+    },
+    ar: {
+      seoTitle: 'التدريب على أرض الواقع — أحمد عمروسي | مِنوفا',
+      metaDescription:
+        'صور من مشروعات تدريب حقيقية لمِنوفا في أنحاء مصر، وأحمد عمروسي متحدثًا عن الذكاء الاصطناعي على التلفزيون. كل صورة تقود إلى دراسة الحالة الخاصة بها.',
+      eyebrow: 'الدليل',
+      title: 'التدريب على أرض الواقع',
+      summary:
+        'صور من مشروعات حقيقية — كهرباء، والمجلس التصديري للصناعات الهندسية، وجامعة القاهرة، وأورنج مصر، ووزارة الشباب والرياضة — كل صورة مرتبطة بدراسة الحالة التي توثّق ما نُفِّذ وما تغيّر. ومعها ظهور أحمد عمروسي على التلفزيون شارحًا كيف تُستخدم أدوات الذكاء الاصطناعي جيدًا. ولا توجد هنا صورة واحدة من بنوك الصور.',
+      faqs: [
+        {
+          q: 'هل هذه صور من جلسات تدريب حقيقية؟',
+          a: 'نعم. كل صورة على هذه الصفحة من مشروع موثَّق، وكل واحدة تقود إلى دراسة الحالة التي تسجّل العميل والبرنامج والجمهور والنتيجة. ولا تُستخدم صور من بنوك الصور في أي موضع من هذا الموقع.',
+        },
+        {
+          q: 'هل أستطيع معرفة ما نُفِّذ فعلًا في كل جلسة؟',
+          a: 'نعم — انقر أي صورة. وتعرض دراسة الحالة خلفها التحدي، والمنهج جلسةً جلسة، وما خرج به المشاركون.',
+        },
+        {
+          q: 'هل يمكن تنفيذ الجلسة نفسها لفريقي؟',
+          a: 'نعم. تُنفَّذ البرامج حضوريًا أو أونلاين مباشر في مصر والعراق والسعودية والإمارات وقطر والكويت وعُمان، بالعربية أو الإنجليزية. أرسل عدد المشاركين ومستواهم والتواريخ المفضّلة ويصلك عرض مكتوب خلال يومَي عمل.',
+        },
+      ],
+    },
+  },
   speaking: {
     en: {
       seoTitle: 'Keynotes & Workshops — Ahmed Amrousy | Menova',

@@ -19,6 +19,7 @@ export const primaryNav: NavItem[] = [
 export const mobileNav: NavItem[] = [
   { key: '', label: 'nav.home' },
   ...primaryNav.slice(0, 5),
+  { key: 'training-in-action', label: 'nav.inAction' },
   { key: 'speaking', label: 'nav.speaking' },
   { key: 'podcast', label: 'nav.podcast' },
   { key: 'contact', label: 'nav.contact' },
@@ -26,6 +27,7 @@ export const mobileNav: NavItem[] = [
 
 export const footerExplore: NavItem[] = [
   { key: 'about', label: 'nav.about' },
+  { key: 'training-in-action', label: 'nav.inAction' },
   { key: 'method', label: 'nav.method' },
   { key: 'case-studies', label: 'nav.cases' },
   { key: 'insights', label: 'nav.insights' },
