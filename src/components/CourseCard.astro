@@ -18,7 +18,7 @@ const href = path(`courses/${slug}`, lang);
 ---
 
 <article class={`card ${flagship ? 'card--flag-green' : 'card--flag'}`}>
-  {flagship && <span class="pill pill--green" style="align-self:flex-start">{t('heading.courses')}</span>}
+  {flagship && <span class="pill pill--green" style="align-self:flex-start">{t('label.flagship')}</span>}
   <h3>
     <a href={href} class="card__title-link">{title}</a>
   </h3>

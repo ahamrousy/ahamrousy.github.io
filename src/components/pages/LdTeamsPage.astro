@@ -1,0 +1,372 @@
+---
+import type { Locale } from '~/site.config';
+import { mailtoUrl, whatsappUrl } from '~/site.config';
+import { asset, path } from '~/i18n/routing';
+import { useTranslations } from '~/i18n/ui';
+import { entriesFor } from '~/i18n/content';
+import { copy } from '~/data/pages';
+import {
+  graph,
+  personSchema,
+  organizationSchema,
+  breadcrumbSchema,
+  faqSchema,
+  ORG_ID,
+} from '~/lib/schema';
+
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import Breadcrumbs from '~/components/Breadcrumbs.astro';
+import PageHeader from '~/components/PageHeader.astro';
+import LogoWall from '~/components/LogoWall.astro';
+import Faq from '~/components/Faq.astro';
+
+interface Props {
+  lang: Locale;
+}
+const { lang } = Astro.props;
+const ar = lang === 'ar';
+const t = useTranslations(lang);
+const c = copy('ldTeams', lang);
+
+/**
+ * The corporate buyer's page.
+ *
+ * An L&D or procurement lead shortlisting a trainer works through a fixed set
+ * of questions — who, how many, how soon, in what language, on whose data, with
+ * what proof. The answers all existed, spread across the geo, course, case-study
+ * and insight pages; this puts them in the order they get asked.
+ *
+ * Nothing here is a new commitment. If a figure changes on the page it came
+ * from (group size and lead times live in the geo pages), change it here too.
+ */
+const facts = ar
+  ? [
+      ['المدرب', 'أحمد عمروسي، يقدّم كل برنامج بنفسه. محاضر التعليم التنفيذي بالجامعة الأمريكية بالقاهرة، و25 عامًا في قيادة التسويق.'],
+      ['اللغة', 'إنجليزية بالكامل، أو شرح بالعربية مع شرائح ومواد إنجليزية'],
+      ['الصيغة', 'حضوريًا في مقركم أو في مكان خارجي، أو أونلاين مباشر. 70% تطبيق عملي.'],
+      ['المدة', 'يوم تنفيذي من 8 ساعات، أو 16 ساعة على يومين، أو أربعة أنصاف أيام'],
+      ['حجم المجموعة', 'من 10 إلى 25 مشاركًا في الجلسة؛ والأعداد الأكبر على دفعات'],
+      ['الأدوات', 'مايكروسوفت كوبايلوت وشات جي بي تي وكلود وNotebookLM، أو منصتكم المعتمدة'],
+      ['المهلة', 'عادةً 2–3 أسابيع في مصر، و3–4 أسابيع في الخليج'],
+      ['العرض', 'مكتوب، بالأجندة والمدة والسعر، خلال يومَي عمل'],
+    ]
+  : [
+      ['Trainer', 'Ahmed Amrousy delivers every programme himself. Executive Education Instructor at the American University in Cairo, with 25 years of marketing leadership.'],
+      ['Language', 'Full English, or Arabic with English slides and materials'],
+      ['Format', 'On-site at your offices or an offsite venue, or live online. 70% hands-on.'],
+      ['Duration', 'An 8-hour executive day, or 16 hours over two days or four half-days'],
+      ['Group size', '10–25 people per session; larger groups are trained in runs'],
+      ['Tools', 'Microsoft Copilot, ChatGPT, Claude and NotebookLM, or your own approved platform'],
+      ['Lead time', 'Typically 2–3 weeks in Egypt and 3–4 weeks in the Gulf'],
+      ['Proposal', 'Written, with agenda, duration and price, within two working days'],
+    ];
+
+/** Population → programme. Durations come from the course files themselves. */
+const courses = new Map((await entriesFor('courses', lang)).map((e) => [e.slug, e]));
+const populations = (
+  ar
+    ? [
+        ['القيادات والمديرون العامون', 'ai-for-executives'],
+        ['المديرون والفرق متعددة التخصصات', 'ai-for-business'],
+        ['فرق العلامات التجارية والتسويق والمبيعات', 'ai-for-marketing-and-sales'],
+        ['العمليات والمالية والموارد البشرية والخدمات المشتركة', 'ai-for-automation'],
+        ['فريق قيادة يحتاج استراتيجية مكتوبة', 'ai-for-business-strategy'],
+        ['المدربون الداخليون وفريق التطوير نفسه', 'ai-for-educators'],
+      ]
+    : [
+        ['Executives and general managers', 'ai-for-executives'],
+        ['Managers and mixed professional teams', 'ai-for-business'],
+        ['Brand, marketing and sales teams', 'ai-for-marketing-and-sales'],
+        ['Operations, finance, HR and shared services', 'ai-for-automation'],
+        ['A leadership team that needs a written AI strategy', 'ai-for-business-strategy'],
+        ['Your internal trainers and the L&D team itself', 'ai-for-educators'],
+      ]
+).flatMap(([who, slug]) => {
+  const course = courses.get(slug!);
+  return course ? [{ who, slug, title: course.data.title, duration: course.data.duration }] : [];
+});
+
+const steps = ar
+  ? [
+      ['مكالمة قصيرة', 'مَن سيتدرّب، وما الذي يجب أن يصبح قادرًا عليه، وأي أدوات معتمدة لديكم، وأي لغة.'],
+      ['عرض مكتوب', 'أجندة ومدة وسعر خلال يومَي عمل.'],
+      ['الاتفاق على حدود البيانات', 'ما يمكن إدخاله في أداة ذكاء اصطناعي، وما يُجهَّل أولًا، وما لا يخرج من الشركة.'],
+      ['التنفيذ على العمل الفعلي', 'يعمل المشاركون على مهامهم ومستنداتهم، وتُراجَع النتائج مباشرةً.'],
+      ['القياس', 'تراجعون المهام المتفق عليها بعد 30 و90 يومًا، ومدى الاستخدام بعد 60 يومًا.'],
+    ]
+  : [
+      ['A short call', 'Who is being trained, what they should be able to do afterwards, which tools you have approved, and which language.'],
+      ['A written proposal', 'Agenda, duration and price within two working days.'],
+      ['Agree the data rules', 'What may go into an AI tool, what is anonymised first, and what never leaves the company.'],
+      ['Delivery on real work', 'Participants work on their own tasks and documents, and the output is reviewed live.'],
+      ['Measurement', 'You check the agreed tasks after 30 and 90 days, and actual use at 60 days.'],
+    ];
+
+const proof = ar
+  ? [
+      { slug: 'kahraba', client: 'كهرباء — الطاقة', figure: '65 تنفيذيًا', text: 'ثلاث دفعات من ورشة مدتها 16 ساعة على مايكروسوفت كوبايلوت، بتقييم 4.8 من 5.' },
+      { slug: 'orange-egypt', client: 'أورنج مصر — الاتصالات', figure: 'منصتهم هم', text: 'بناء وكيل ذكاء اصطناعي داخل المنصة المعتمدة لدى الشركة، يجيب من مستندات موثوقة ويذكر مصدره.' },
+      { slug: 'eece', client: 'المجلس التصديري للصناعات الهندسية', figure: 'يومان', text: 'ورشة استراتيجية لقيادات الشركات الأعضاء، من تحليل الوضع إلى خطة 90 يومًا.' },
+    ]
+  : [
+      { slug: 'kahraba', client: 'Kahraba — energy', figure: '65 executives', text: 'Three runs of a 16-hour workshop on Microsoft Copilot, rated 4.8 out of 5.' },
+      { slug: 'orange-egypt', client: 'Orange Egypt — telecoms', figure: 'Their own platform', text: 'Building an AI agent inside the company’s approved platform that answers from trusted documents and cites them.' },
+      { slug: 'eece', client: 'Engineering Export Council of Egypt', figure: 'Two days', text: 'A strategy workshop for member-company executives, from situation analysis to a 90-day plan.' },
+    ];
+
+const rfpSubject = ar ? 'طلب عرض: تدريب ذكاء اصطناعي' : 'Request for proposal: AI training';
+const rfpBody = ar
+  ? 'أهلًا أحمد،\n\nنبحث عن تدريب ذكاء اصطناعي لفريقنا.\n\nالشركة والقطاع:\nالفئة المستهدفة ومستواها الوظيفي:\nعدد المشاركين:\nالأدوات المعتمدة لدينا:\nلغة التقديم:\nالمدينة أو أونلاين:\nالتواريخ المقترحة:\nما نريد أن يصبحوا قادرين عليه:\n\nشكرًا.'
+  : 'Hello Ahmed,\n\nWe are looking for AI training for our team.\n\nCompany and sector:\nWho is being trained, and their level:\nNumber of participants:\nAI tools approved in our company:\nDelivery language:\nCity, or online:\nPreferred dates:\nWhat they should be able to do afterwards:\n\nThank you.';
+const waText = ar
+  ? 'أهلًا أحمد، نبحث عن تدريب ذكاء اصطناعي لفريق في شركتنا.'
+  : 'Hello Ahmed — we are looking for AI training for a team at our company.';
+
+const crumbs = [{ name: t('nav.home'), key: '' }];
+const jsonLd = graph([
+  personSchema(lang),
+  organizationSchema(lang),
+  breadcrumbSchema([...crumbs, { name: c.title, key: 'for-ld-teams' }], lang),
+  {
+    '@type': 'Service',
+    name: c.title,
+    serviceType: 'Corporate AI training',
+    description: c.summary,
+    provider: { '@id': ORG_ID },
+    audience: { '@type': 'BusinessAudience', audienceType: 'Learning and development, talent and procurement teams' },
+    areaServed: ['EG', 'SA', 'AE', 'QA', 'KW', 'OM', 'IQ'],
+    availableLanguage: ['ar', 'en'],
+  },
+  faqSchema(c.faqs ?? []),
+]);
+---
+
+<BaseLayout lang={lang} routeKey="for-ld-teams" title={c.seoTitle} description={c.metaDescription} jsonLd={jsonLd}>
+  <Breadcrumbs lang={lang} crumbs={crumbs} current={t('nav.ldTeams')} />
+  <PageHeader lang={lang} eyebrow={c.eyebrow} title={c.title} summary={c.summary} />
+
+  <section class="section section--tight" aria-labelledby="glance-heading">
+    <div class="container ld-glance">
+      <div>
+        <h2 id="glance-heading">{ar ? 'في لمحة' : 'At a glance'}</h2>
+        <dl class="spec">
+          {facts.map(([label, value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}
+        </dl>
+      </div>
+      <aside>
+        <figure class="ld-photo">
+          <img
+            src={asset('images/training-room.webp')}
+            alt={ar ? 'أحمد عمروسي يقدّم ورشة ذكاء اصطناعي لتنفيذيين يعملون على حواسيبهم' : 'Ahmed Amrousy leading an AI workshop for executives working at their laptops'}
+            width="1000"
+            height="562"
+            decoding="async"
+          />
+          <figcaption>{ar ? 'إحدى دفعات ورشة كهرباء' : 'One of the Kahraba workshop runs'}</figcaption>
+        </figure>
+        <div class="btn-row">
+          <a class="btn btn--primary" href={path('contact', lang)}>{t('cta.primary')}</a>
+          <a class="btn btn--secondary" href={mailtoUrl(rfpSubject, rfpBody)}>{ar ? 'اطلب عرضًا بالبريد' : 'Email a request'}</a>
+        </div>
+        <p>
+          <a class="btn btn--ghost" href={asset('downloads/ahmed-amrousy-profile.pdf')} download>
+            {ar ? 'حمّل ملف المدرب (PDF)' : 'Download the trainer profile (PDF)'}
+          </a>
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section--tinted" aria-labelledby="who-heading">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="who-heading">{ar ? 'أي برنامج لأي فريق' : 'Which programme for which team'}</h2>
+        <p>{ar ? 'كل برنامج يُفصَّل على شركتكم قبل التنفيذ.' : 'Every programme is tailored to your company before it is delivered.'}</p>
+      </div>
+      <ul class="ld-match" role="list">
+        {
+          populations.map((p) => (
+            <li>
+              <a href={path(`courses/${p.slug}`, lang)}>
+                <span class="ld-match__who">{p.who}</span>
+                <span class="ld-match__course">{p.title}</span>
+                <span class="ld-match__time">{p.duration}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="steps-heading">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="steps-heading">{ar ? 'من المكالمة الأولى إلى نتيجة مقيسة' : 'From first call to measured result'}</h2>
+      </div>
+      <ol class="ld-steps">
+        {steps.map(([title, text]) => <li><h3>{title}</h3><p>{text}</p></li>)}
+      </ol>
+      <p>
+        <a class="btn btn--ghost" href={path('insights/measuring-roi-of-ai-training', lang)}>
+          {ar ? 'كيف تقيس أثر التدريب' : 'How to measure AI training'}
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <section class="section section--tinted" aria-labelledby="ld-proof-heading">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="ld-proof-heading">{ar ? 'مشروعات يمكنكم مراجعتها' : 'Engagements you can check'}</h2>
+      </div>
+      <div class="grid grid--3">
+        {
+          proof.map((item) => (
+            <article class="card card--flag-green">
+              <p class="card__meta"><span>{item.client}</span></p>
+              <h3 class="ld-figure">{item.figure}</h3>
+              <p>{item.text}</p>
+              <p style="margin-block-start:auto;padding-block-start:0.75rem">
+                <a class="btn btn--ghost" href={path(`case-studies/${item.slug}`, lang)} aria-label={`${t('cta.readCase')}: ${item.client}`}>
+                  {t('cta.readCase')}
+                </a>
+              </p>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <LogoWall lang={lang} />
+
+  <section class="section" aria-labelledby="ld-faq-heading">
+    <div class="container container--narrow">
+      <h2 id="ld-faq-heading" style="margin-block-end:1.5rem">{ar ? 'أسئلة فرق التعلّم والتطوير' : 'Questions L&D teams ask'}</h2>
+      <Faq lang={lang} faqs={c.faqs ?? []} showHeading={false} />
+    </div>
+  </section>
+
+  <section class="section section--tight" aria-labelledby="rfp-heading">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="rfp-heading">{ar ? 'أرسل احتياجك، ويصلك عرض مكتوب' : 'Send your brief, get a written proposal'}</h2>
+        <p>
+          {ar
+            ? 'أخبرنا بمَن سيتدرّب وعددهم وما تريدونهم أن يصبحوا قادرين عليه. ويصلكم عرض بالأجندة والمدة والسعر خلال يومَي عمل.'
+            : 'Tell us who is being trained, how many, and what they should be able to do afterwards. You get an agenda, duration and price within two working days.'}
+        </p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href={path('contact', lang)}>{t('cta.primary')}</a>
+          <a class="btn btn--whatsapp" href={whatsappUrl(waText)} rel="noopener" target="_blank">{t('cta.whatsapp')}</a>
+          <a class="btn btn--secondary" href={mailtoUrl(rfpSubject, rfpBody)}>{ar ? 'اطلب عرضًا بالبريد' : 'Email a request'}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .ld-glance {
+    display: grid;
+    gap: var(--space-l);
+  }
+  .ld-glance h2 {
+    margin-block-end: var(--space-s);
+  }
+  @media (min-width: 900px) {
+    .ld-glance {
+      grid-template-columns: 1.25fr 1fr;
+      align-items: start;
+    }
+  }
+  .ld-photo {
+    margin: 0 0 var(--space-m);
+  }
+  .ld-photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: var(--radius-l);
+  }
+  .ld-photo figcaption {
+    margin-block-start: var(--space-2xs);
+    font-size: var(--step--1);
+    color: var(--ink-3);
+  }
+  .ld-match {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-block-start: 1px solid var(--line);
+  }
+  .ld-match a {
+    display: grid;
+    gap: var(--space-3xs) var(--space-m);
+    padding-block: var(--space-s);
+    border-block-end: 1px solid var(--line);
+    text-decoration: none;
+    color: inherit;
+  }
+  .ld-match a:hover .ld-match__course {
+    text-decoration: underline;
+  }
+  .ld-match__who {
+    font-weight: 650;
+  }
+  .ld-match__course {
+    color: var(--crimson);
+    font-weight: 600;
+  }
+  .ld-match__time {
+    color: var(--ink-3);
+    font-size: var(--step--1);
+  }
+  @media (min-width: 760px) {
+    .ld-match a {
+      grid-template-columns: 1.4fr 1fr 1fr;
+      align-items: baseline;
+    }
+  }
+  .ld-steps {
+    list-style: none;
+    counter-reset: step;
+    margin: 0 0 var(--space-m);
+    padding: 0;
+    display: grid;
+    gap: var(--space-m);
+  }
+  .ld-steps li {
+    counter-increment: step;
+    border-block-start: 3px solid var(--green);
+    padding-block-start: var(--space-s);
+  }
+  .ld-steps li::before {
+    content: counter(step);
+    font-weight: 700;
+    color: var(--green-dark);
+  }
+  .ld-steps h3 {
+    font-size: var(--step-0);
+    margin-block: var(--space-3xs);
+  }
+  .ld-steps p {
+    margin: 0;
+    font-size: var(--step--1);
+    color: var(--ink-2);
+  }
+  @media (min-width: 640px) {
+    .ld-steps {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  @media (min-width: 1000px) {
+    .ld-steps {
+      grid-template-columns: repeat(5, 1fr);
+    }
+  }
+  .ld-figure {
+    font-size: var(--step-2);
+  }
+</style>

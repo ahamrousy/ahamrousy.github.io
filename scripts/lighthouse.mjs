@@ -35,6 +35,9 @@ const ROUTES = [
   { label: 'Article (EN)', url: '/insights/pocab-vs-gcse-f/' },
   { label: 'Home (AR, RTL)', url: '/ar/' },
   { label: 'About (AR, RTL)', url: '/ar/about/' },
+  { label: 'L&D teams (EN)', url: '/for-ld-teams/' },
+  { label: 'L&D teams (AR, RTL)', url: '/ar/for-ld-teams/' },
+  { label: 'Menova (EN)', url: '/menova/' },
 ];
 
 const MIME = {

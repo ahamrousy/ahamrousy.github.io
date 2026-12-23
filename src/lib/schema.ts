@@ -141,11 +141,14 @@ export function organizationSchema(lang: Locale): Json {
     '@type': ['Organization', 'EducationalOrganization'],
     '@id': ORG_ID,
     name: brand.name,
-    alternateName: lang === 'ar' ? 'مِنوفا' : 'Menova AI Training',
+    alternateName: ['مِنوفا', 'Menova AI Training', 'Menova (Ahmed Amrousy)', 'Menova: Ahmed Amrousy'],
+    // Google's AI Mode answered "What is Menova?" with MENANOVA (22 Dec 2026).
+    disambiguatingDescription:
+      'Corporate AI training practice in Cairo, founded by Ahmed Amrousy. Not affiliated with MENANOVA.',
     description:
       lang === 'ar'
-        ? 'مِنوفا جهة تدريب متخصصة في الذكاء الاصطناعي للأعمال، أسَّسها أحمد عمروسي، وتقدّم برامج تنفيذية للشركات في مصر والسعودية والإمارات بالعربية والإنجليزية.'
-        : 'Menova is an AI-for-Business training practice founded by Ahmed Amrousy, delivering executive programmes to companies in Egypt, Saudi Arabia and the UAE in Arabic and English.',
+        ? 'مِنوفا جهة تدريب متخصصة في الذكاء الاصطناعي للأعمال، أسَّسها أحمد عمروسي، ومقرها القاهرة. تقدّم برامجها لفرق القيادة والإدارات في مصر والعراق والسعودية والإمارات وقطر والكويت وعُمان، بالعربية أو الإنجليزية.'
+        : 'Menova is a corporate AI training practice in Cairo, founded and led by Ahmed Amrousy. It offers programmes to leadership teams and departments in Egypt, Iraq, Saudi Arabia, the UAE, Qatar, Kuwait and Oman, on using generative AI in their own work, in Arabic or English.',
     url: absolute(path('', lang)),
     logo: absolute(asset('images/menova-logo.png')),
     image: absolute(asset('og/home.png')),
@@ -176,7 +179,9 @@ export function organizationSchema(lang: Locale): Json {
       availableLanguage: ['ar', 'en'],
       areaServed: ['EG', 'IQ', 'SA', 'AE', 'QA', 'KW', 'OM'],
     },
-    sameAs: sameAs(),
+    // Company profiles only. Listing Ahmed's personal profiles here told search
+    // engines that Menova and Ahmed were the same thing.
+    sameAs: [contact.linkedinCompany],
   });
 }
 

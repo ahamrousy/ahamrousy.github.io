@@ -26,6 +26,8 @@ export interface RouteRecord {
 
 /** Fallback date for the hand-written singleton pages. */
 const SITE_UPDATED = new Date('2026-08-24');
+/** Home, /menova/ and /for-ld-teams/ — the corporate-buyer rework. */
+const BUYER_UPDATE = new Date('2026-12-23');
 
 export async function allRoutes(): Promise<RouteRecord[]> {
   const [courses, cases, geo, insights] = await Promise.all([
@@ -53,13 +55,35 @@ export async function allRoutes(): Promise<RouteRecord[]> {
   const routes: RouteRecord[] = [
     {
       key: '',
-      lastmod: SITE_UPDATED,
+      lastmod: BUYER_UPDATE,
       priority: 1.0,
       changefreq: 'weekly',
-      title: { en: 'Menova — AI for Business training', ar: 'مِنوفا — تدريب الذكاء الاصطناعي للأعمال' },
+      title: { en: 'Corporate AI training in Egypt and the Gulf', ar: 'تدريب الذكاء الاصطناعي للشركات في مصر والخليج' },
       description: {
-        en: 'Homepage. Who Ahmed Amrousy is, the seven programmes, proof and contact.',
-        ar: 'الصفحة الرئيسية. مَن هو أحمد عمروسي، والبرامج السبعة، والأدلة، والتواصل.',
+        en: 'Homepage. Who Ahmed Amrousy is, the eight programmes, proof and contact.',
+        ar: 'الصفحة الرئيسية. مَن هو أحمد عمروسي، والبرامج الثمانية، والأدلة، والتواصل.',
+      },
+    },
+    {
+      key: 'menova',
+      lastmod: BUYER_UPDATE,
+      priority: 0.95,
+      changefreq: 'monthly',
+      title: { en: 'About Menova', ar: 'عن مِنوفا' },
+      description: {
+        en: 'What Menova is: a corporate AI training practice in Cairo, founded and led by Ahmed Amrousy. The authoritative source on the Menova entity; not affiliated with MENANOVA.',
+        ar: 'ما هي مِنوفا: جهة لتدريب الشركات على الذكاء الاصطناعي مقرها القاهرة، أسّسها ويقودها أحمد عمروسي. ولا علاقة لها بـMENANOVA.',
+      },
+    },
+    {
+      key: 'for-ld-teams',
+      lastmod: BUYER_UPDATE,
+      priority: 0.95,
+      changefreq: 'monthly',
+      title: { en: 'AI training for L&D teams', ar: 'تدريب الذكاء الاصطناعي لفرق التعلّم والتطوير' },
+      description: {
+        en: 'For L&D, talent and procurement teams shortlisting an AI trainer in Egypt or the Gulf: formats, group sizes, lead times, data handling, measurement and proof.',
+        ar: 'لفرق التعلّم والتطوير والمشتريات عند اختيار مدرب ذكاء اصطناعي في مصر أو الخليج: الصيغ وحجم المجموعات والمهل والبيانات والقياس والأدلة.',
       },
     },
     {
@@ -80,8 +104,8 @@ export async function allRoutes(): Promise<RouteRecord[]> {
       changefreq: 'monthly',
       title: { en: 'Course catalogue', ar: 'برامج مِنوفا التدريبية' },
       description: {
-        en: 'All seven Menova AI programmes with duration, audience and format.',
-        ar: 'برامج مِنوفا السبعة بالمدة والفئة المستهدفة والصيغة.',
+        en: 'All eight Menova AI programmes with duration, audience and format.',
+        ar: 'برامج مِنوفا الثمانية بالمدة والفئة المستهدفة والصيغة.',
       },
     },
     {

@@ -31,6 +31,11 @@ const c = copy('home', lang);
 
 const courses = await entriesFor('courses', lang);
 const cases = await entriesFor('caseStudies', lang);
+/** The three engagements a corporate buyer recognises first: scale, a household
+ *  name, and executive strategy work. Named, not taken by file order. */
+const featured = ['kahraba', 'orange-egypt', 'eece'].flatMap((slug) => cases.find((e) => e.slug === slug) ?? []);
+/** Trims to whole words — cutting mid-word looked broken in both languages. */
+const excerpt = (text: string) => `${text.slice(0, 180).replace(/\s+\S*$/, '')}…`;
 const geoPages = await entriesFor('geo', lang);
 const geoByKey = new Map(geoPages.map((entry) => [entry.slug, entry]));
 
@@ -62,6 +67,7 @@ const jsonLd = graph([
             <><span class="w" aria-hidden="true" style={`--i:${i}`}>{word}</span>{' '}</>
           ))}
         </h1>
+        <p class="hero__tagline">{c.tagline as string}</p>
         {/* The GEO payload: a self-contained entity definition, first prose on
             the page, quotable without any surrounding context. */}
         <p class="lede">{c.summary}</p>
@@ -77,7 +83,7 @@ const jsonLd = graph([
           >
             {t('cta.whatsapp')}
           </a>
-          <a class="btn btn--secondary" href={path('courses', lang)}>{t('cta.allCourses')}</a>
+          <a class="btn btn--secondary" href={path('for-ld-teams', lang)}>{t('nav.ldTeams')}</a>
         </div>
         <p class="hero__meet">
           <a href={path('about', lang)}>
@@ -127,13 +133,55 @@ const jsonLd = graph([
     </div>
   </section>
 
+  <LogoWall lang={lang} />
+
+  {/* ── For the corporate buyer ─────────────────────────────────────────── */}
+  <section class="section" aria-labelledby="ld-heading">
+    <div class="container home-ld">
+      <img
+        src={asset('images/training-room.webp')}
+        alt={lang === 'ar' ? 'أحمد عمروسي يقدّم ورشة ذكاء اصطناعي لتنفيذيين يعملون على حواسيبهم' : 'Ahmed Amrousy leading an AI workshop for executives working at their laptops'}
+        width="1000"
+        height="562"
+        loading="lazy"
+        decoding="async"
+      />
+      <div>
+        <h2 id="ld-heading">{lang === 'ar' ? 'تختار مدربًا لشركتك؟' : 'Choosing a trainer for your company?'}</h2>
+        <ul>
+          {
+            (lang === 'ar'
+              ? [
+                  'مدرب واحد خبير يصمّم البرنامج وينفّذه بنفسه',
+                  'بالإنجليزية أو العربية، حضوريًا أو أونلاين مباشر',
+                  'على أدواتكم المعتمدة، وبحدود مكتوبة لحماية بياناتكم',
+                  'من 10 إلى 25 مشاركًا في الجلسة، والأعداد الأكبر على دفعات',
+                  'عرض مكتوب بالأجندة والمدة والسعر خلال يومَي عمل',
+                ]
+              : [
+                  'One senior trainer designs and delivers the programme',
+                  'In English or Arabic, on-site or live online',
+                  'On your approved AI tools, with written rules for your data',
+                  '10–25 people per session, with larger groups trained in runs',
+                  'A written proposal with agenda, duration and price in two working days',
+                ]
+            ).map((item) => <li>{item}</li>)
+          }
+        </ul>
+        <a class="btn btn--primary" href={path('for-ld-teams', lang)}>
+          {lang === 'ar' ? 'معلومات لفرق التعلّم والتطوير' : 'Information for L&D teams'}
+        </a>
+      </div>
+    </div>
+  </section>
+
   <section class="section section--tinted" aria-labelledby="courses-heading">
     <div class="container">
       <div class="section-head">
         <h2 id="courses-heading">{t('heading.courses')}</h2>
         <p class="lede">{c.coursesIntro}</p>
       </div>
-      <div class="grid grid--3">
+      <div class="grid grid--4 home-courses">
         {
           courses.map((course) => (
             <CourseCard
@@ -158,7 +206,7 @@ const jsonLd = graph([
       </div>
       <div class="grid grid--3">
         {
-          cases.slice(0, 3).map((entry) => (
+          featured.map((entry) => (
             <article class="card card--flag-green">
               <p class="card__meta">
                 <span>{entry.data.client}</span>
@@ -167,7 +215,7 @@ const jsonLd = graph([
               <h3>
                 <a href={path(`case-studies/${entry.slug}`, lang)}>{entry.data.title}</a>
               </h3>
-              <p>{entry.data.challenge.slice(0, 180)}…</p>
+              <p>{excerpt(entry.data.challenge)}</p>
             </article>
           ))
         }
@@ -178,9 +226,7 @@ const jsonLd = graph([
     </div>
   </section>
 
-  <LogoWall lang={lang} />
-
-  <section class="section" aria-labelledby="regions-heading">
+  <section class="section section--tinted" aria-labelledby="regions-heading">
     <div class="container">
       <div class="section-head">
         <h2 id="regions-heading">{t('footer.regions')}</h2>
@@ -202,7 +248,7 @@ const jsonLd = graph([
     </div>
   </section>
 
-  <section class="section section--tinted" aria-labelledby="faq-heading">
+  <section class="section" aria-labelledby="faq-heading">
     <div class="container container--narrow">
       <h2 id="faq-heading" style="margin-block-end:1.5rem">{t('heading.faq')}</h2>
       <Faq lang={lang} faqs={c.faqs ?? []} showHeading={false} />
@@ -213,6 +259,32 @@ const jsonLd = graph([
 </BaseLayout>
 
 <style>
+  .hero__tagline {
+    margin-block: var(--space-xs) var(--space-s);
+    font-size: var(--step-1);
+    font-weight: 600;
+    color: var(--coral-strong);
+  }
+  .home-ld {
+    display: grid;
+    gap: var(--space-l);
+    align-items: center;
+  }
+  .home-ld img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-l);
+  }
+  .home-ld ul {
+    margin-block: var(--space-s) var(--space-m);
+    display: grid;
+    gap: var(--space-2xs);
+  }
+  @media (min-width: 900px) {
+    .home-ld {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
   .hero__badges {
     display: flex;
     justify-content: center;

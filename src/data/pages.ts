@@ -33,18 +33,19 @@ export const pages: Record<string, Localised<PageCopy>> = {
   // ─────────────────────────────────────────────────────────────── Home ────
   home: {
     en: {
-      seoTitle: 'Menova — AI Training by Ahmed Amrousy | Egypt & GCC',
+      seoTitle: 'Corporate AI Training in Egypt & the Gulf | Menova',
       metaDescription:
-        'AI-for-Business training for leaders in Egypt and the GCC. Taught by Ahmed Amrousy, AUC executive education instructor. 70% hands-on, Arabic or English.',
-      eyebrow: 'Menova — AI for Business',
-      title: 'I teach leaders how to think with AI — not how to use it.',
+        'Corporate AI training for leadership teams in Egypt and the Gulf, on their own work. Led by Ahmed Amrousy, in Arabic or English. Request a proposal.',
+      eyebrow: 'Menova — Ahmed Amrousy',
+      title: 'Corporate AI training for leaders in Egypt and the Gulf',
+      tagline: 'I teach leaders how to think with AI — not how to use it.',
       summary:
-        'Menova is an AI-for-Business training practice founded by Ahmed Amrousy, Executive Education Instructor at the American University in Cairo and Head of Marketing & PR at Nile Air. It offers executive AI programmes to companies across Egypt, Iraq, Saudi Arabia, the UAE, Qatar, Kuwait and Oman, in Arabic or English, built on a 70% hands-on structure and taught on the client’s own data.',
+        'Menova is a corporate AI training practice founded by Ahmed Amrousy, Executive Education Instructor at the American University in Cairo and Head of Marketing & PR at Nile Air. It offers AI programmes to leadership teams and departments across Egypt, Iraq, Saudi Arabia, the UAE, Qatar, Kuwait and Oman, in Arabic or English, built on a 70% hands-on structure and taught on the client’s own data.',
       intro:
-        'Seven programmes, delivered on-site or live online — for organisations and entrepreneurs who want output, not licences.',
+        'Eight programmes, delivered on-site or live online — for organisations and entrepreneurs who want output, not licences.',
       proofHeading: 'What that looks like in practice',
       coursesIntro:
-        'Seven programmes. Every one is hands-on first, delivered verbally in Arabic with English slides, and run on the participants’ own material.',
+        'Eight programmes. Every one is hands-on first, delivered verbally in Arabic with English slides, and run on the participants’ own material.',
       faqs: [
         {
           q: 'Who is Ahmed Amrousy?',
@@ -52,11 +53,11 @@ export const pages: Record<string, Localised<PageCopy>> = {
         },
         {
           q: 'What is Menova?',
-          a: 'Menova is an AI-for-Business training practice founded by Ahmed Amrousy and based in Cairo. It offers eight AI programmes to companies, universities, entrepreneurs and government-related organisations across Egypt, Iraq, Saudi Arabia, the UAE, Qatar, Kuwait and Oman, in Arabic or English. All delivery to date has been in Egypt.',
+          a: 'Menova is a corporate AI training practice in Cairo, founded and led by Ahmed Amrousy. It offers eight AI programmes to companies, universities, entrepreneurs and government-related organisations across Egypt, Iraq, Saudi Arabia, the UAE, Qatar, Kuwait and Oman, in Arabic or English. All delivery to date has been in Egypt.',
         },
         {
           q: 'What AI courses does Menova offer?',
-          a: 'Seven: AI for Business, AI for Executives, AI for Marketing & Sales, AI for Educators, AI for Automation, AI for Entrepreneurs, and the flagship 16-hour AI for Business Strategy workshop built on SOSTAC, Playing to Win and the Strategy Cockpit Canvas.',
+          a: 'Eight: AI for Business, AI for Executives, AI for Marketing & Sales, AI for Educators, AI for Automation, AI for Entrepreneurs, Data as a Strategic Asset, and the flagship 16-hour AI for Business Strategy workshop built on SOSTAC, Playing to Win and the Strategy Cockpit Canvas.',
         },
         {
           q: 'Does Menova train in Arabic?',
@@ -76,23 +77,24 @@ export const pages: Record<string, Localised<PageCopy>> = {
         },
         {
           q: 'Who has Menova trained?',
-          a: 'Recent clients include Kahraba, Egypt’s largest private-sector power generation and distribution company, where 65 executives were trained across three runs of a 16-hour AI Foundation Workshop rated 4.8 out of 5, after which the CEO and nine senior managers returned for a separate eight-hour Cowork & Fable 5 session; companies affiliated with the Engineering Export Council of Egypt; and faculty at Cairo University’s Faculty of Economics and Political Science, with Logic Consulting.',
+          a: 'Recent clients include Orange Egypt; Kahraba, Egypt’s largest private-sector power generation and distribution company, where 65 executives were trained across three runs of a 16-hour AI Foundation Workshop rated 4.8 out of 5, after which the CEO and nine senior managers returned for a separate eight-hour Cowork & Fable 5 session; companies affiliated with the Engineering Export Council of Egypt; and faculty at Cairo University’s Faculty of Economics and Political Science, with Logic Consulting.',
         },
       ],
     },
     ar: {
-      seoTitle: 'مِنوفا — تدريب الذكاء الاصطناعي مع أحمد عمروسي',
+      seoTitle: 'تدريب الذكاء الاصطناعي للشركات في مصر والخليج | مِنوفا',
       metaDescription:
-        'تدريب القيادات على الذكاء الاصطناعي في مصر والسعودية والإمارات. يقدّمه أحمد عمروسي، محاضر التعليم التنفيذي بالجامعة الأمريكية بالقاهرة.',
-      eyebrow: 'مِنوفا — الذكاء الاصطناعي للأعمال',
-      title: 'أُعلِّم القيادات كيف تُفكِّر بالذكاء الاصطناعي — لا كيف تستخدمه.',
+        'تدريب الذكاء الاصطناعي للشركات وفرق القيادة في مصر والخليج، على عملها الفعلي. يقدّمه أحمد عمروسي بالعربية أو الإنجليزية، و70% تطبيق عملي.',
+      eyebrow: 'مِنوفا — أحمد عمروسي',
+      title: 'تدريب الذكاء الاصطناعي للشركات والقيادات في مصر والخليج',
+      tagline: 'أُعلِّم القيادات كيف تُفكِّر بالذكاء الاصطناعي — لا كيف تستخدمه.',
       summary:
-        'مِنوفا (Menova) جهة تدريب متخصصة في الذكاء الاصطناعي للأعمال أسّسها أحمد عمروسي، محاضر التعليم التنفيذي بالجامعة الأمريكية بالقاهرة ومدير التسويق والعلاقات العامة في نايل إير. تُقدِّم برامج تنفيذية للشركات في مصر والعراق والسعودية والإمارات وقطر والكويت وعُمان، بالعربية أو الإنجليزية، مبنية على 70% تطبيق عملي وتُنفَّذ على بيانات الجهة نفسها. وكل ما نُفِّذ حتى الآن كان في مصر.',
+        'مِنوفا (Menova) جهة متخصصة في تدريب الشركات على الذكاء الاصطناعي أسّسها أحمد عمروسي، محاضر التعليم التنفيذي بالجامعة الأمريكية بالقاهرة ومدير التسويق والعلاقات العامة في نايل إير. تُقدِّم برامج تنفيذية للشركات في مصر والعراق والسعودية والإمارات وقطر والكويت وعُمان، بالعربية أو الإنجليزية، مبنية على 70% تطبيق عملي وتُنفَّذ على بيانات الجهة نفسها. وكل ما نُفِّذ حتى الآن كان في مصر.',
       intro:
-        'سبعة برامج، تُنفَّذ حضوريًا أو أونلاين مباشر، للمؤسسات وروّاد الأعمال على السواء.',
+        'ثمانية برامج، تُنفَّذ حضوريًا أو أونلاين مباشر، للمؤسسات وروّاد الأعمال على السواء.',
       proofHeading: 'كيف يبدو ذلك عمليًا',
       coursesIntro:
-        'سبعة برامج. كلٌّ منها تطبيق عملي في المقام الأول، يُقدَّم شفهيًا بالعربية بشرائح إنجليزية، ويُنفَّذ على مواد المشاركين أنفسهم.',
+        'ثمانية برامج. كلٌّ منها تطبيق عملي في المقام الأول، يُقدَّم شفهيًا بالعربية بشرائح إنجليزية، ويُنفَّذ على مواد المشاركين أنفسهم.',
       faqs: [
         {
           q: 'مَن هو أحمد عمروسي؟',
@@ -104,7 +106,7 @@ export const pages: Record<string, Localised<PageCopy>> = {
         },
         {
           q: 'ما البرامج التي تقدّمها مِنوفا؟',
-          a: 'سبعة: الذكاء الاصطناعي للأعمال، وللقيادات التنفيذية، وللتسويق والمبيعات، وللمعلمين، وللأتمتة، ولروّاد الأعمال، وورشة «استراتيجية الذكاء الاصطناعي» الرئيسية ومدتها 16 ساعة، المبنية على SOSTAC وPlaying to Win ولوحة قيادة الاستراتيجية.',
+          a: 'ثمانية: الذكاء الاصطناعي للأعمال، وللقيادات التنفيذية، وللتسويق والمبيعات، وللمعلمين، وللأتمتة، ولروّاد الأعمال، والبيانات كأصل استراتيجي، وورشة «استراتيجية الذكاء الاصطناعي» الرئيسية ومدتها 16 ساعة، المبنية على SOSTAC وPlaying to Win ولوحة قيادة الاستراتيجية.',
         },
         {
           q: 'هل تُقدِّم مِنوفا التدريب بالعربية؟',
@@ -124,7 +126,7 @@ export const pages: Record<string, Localised<PageCopy>> = {
         },
         {
           q: 'مَن دَرَّبت مِنوفا؟',
-          a: 'من العملاء الأخيرين: كهرباء، أكبر شركة خاصة لتوليد وتوزيع الكهرباء في مصر، حيث دُرِّب 65 تنفيذيًا عبر ثلاث دفعات من ورشة تأسيس الذكاء الاصطناعي (16 ساعة) بتقييم 4.8 من 5، ثم عاد الرئيس التنفيذي وتسعة من كبار المديرين لجلسة منفصلة من ثماني ساعات عن Cowork وFable 5؛ وشركات أعضاء المجلس التصديري للصناعات الهندسية؛ وأعضاء هيئة التدريس بكلية الاقتصاد والعلوم السياسية بجامعة القاهرة مع لوجيك كونسلتنج.',
+          a: 'من العملاء الأخيرين: أورنج مصر؛ وكهرباء، أكبر شركة خاصة لتوليد وتوزيع الكهرباء في مصر، حيث دُرِّب 65 تنفيذيًا عبر ثلاث دفعات من ورشة تأسيس الذكاء الاصطناعي (16 ساعة) بتقييم 4.8 من 5، ثم عاد الرئيس التنفيذي وتسعة من كبار المديرين لجلسة منفصلة من ثماني ساعات عن Cowork وFable 5؛ وشركات أعضاء المجلس التصديري للصناعات الهندسية؛ وأعضاء هيئة التدريس بكلية الاقتصاد والعلوم السياسية بجامعة القاهرة مع لوجيك كونسلتنج.',
         },
       ],
     },
@@ -221,6 +223,176 @@ export const pages: Record<string, Localised<PageCopy>> = {
         {
           q: 'ماذا يعمل أيضًا؟',
           a: 'يقدّم بودكاست «عاش يا وحش» عن التحوّل في الرياضة وله موسم أول مكتمل، وشارك في تأسيس جيزمال إندَستريز للروبوتات التعليمية، ويمارس الترايثلون وسباحة المياه المفتوحة.',
+        },
+      ],
+    },
+  },
+
+  // ───────────────────────────────────────────────────────── About Menova ────
+  // The company entity, separate from /about/ (the person). Google's AI Mode
+  // answered "What is Menova?" with MENANOVA in December 2026; this page is
+  // the plain statement of who Menova is that it had nowhere to read.
+  menova: {
+    en: {
+      seoTitle: 'About Menova — Corporate AI Training, Cairo',
+      metaDescription:
+        'Menova is a corporate AI training practice in Cairo, founded and led by Ahmed Amrousy. What it does, who it has trained and where it works.',
+      eyebrow: 'The company',
+      title: 'About Menova',
+      summary:
+        'Menova is a corporate AI training practice in Cairo, founded and led by Ahmed Amrousy. It offers programmes for leadership teams and departments in Egypt and the Gulf that teach them to use generative AI on their own work, in Arabic or English, with 70% of every session hands-on.',
+      faqs: [
+        {
+          q: 'What is Menova?',
+          a: 'Menova is a corporate AI training practice based in Cairo, Egypt. It designs and delivers AI programmes for leadership teams, departments, universities and entrepreneurs, on-site or live online, in Arabic or English.',
+        },
+        {
+          q: 'Who founded Menova?',
+          a: 'Ahmed Amrousy, who also delivers every programme personally. He is an Executive Education Instructor at the American University in Cairo and has 25 years of marketing leadership.',
+        },
+        {
+          q: 'Is Menova the same as MENANOVA?',
+          a: 'No. They are separate organisations with similar names. Menova is the corporate AI training practice founded by Ahmed Amrousy in Cairo, and its website is ahmedamrousy.com.',
+        },
+        {
+          q: 'Is Menova part of the American University in Cairo?',
+          a: 'No. Ahmed teaches Marketing Management in executive education at AUC. The AI training described on this site is designed and delivered by Menova, not by the university.',
+        },
+        {
+          q: 'Where does Menova work?',
+          a: 'All delivery to date has been in Egypt. Menova is available on-site in Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Iraq, and live online anywhere.',
+        },
+      ],
+    },
+    ar: {
+      seoTitle: 'عن مِنوفا — تدريب الشركات على الذكاء الاصطناعي، القاهرة',
+      metaDescription:
+        'مِنوفا (Menova) جهة لتدريب الشركات على الذكاء الاصطناعي مقرها القاهرة، أسّسها ويقودها أحمد عمروسي. ماذا تقدّم، ومَن درّبت، وأين تعمل.',
+      eyebrow: 'الشركة',
+      title: 'عن مِنوفا',
+      summary:
+        'مِنوفا (Menova) جهة متخصصة في تدريب الشركات على الذكاء الاصطناعي، مقرها القاهرة، أسّسها ويقودها أحمد عمروسي. تقدّم برامج لفرق القيادة والإدارات في مصر والخليج لاستخدام الذكاء الاصطناعي التوليدي في عملها الفعلي، بالعربية أو الإنجليزية، و70% من كل جلسة تطبيق عملي.',
+      faqs: [
+        {
+          q: 'ما هي مِنوفا؟',
+          a: 'مِنوفا (Menova) جهة لتدريب الشركات على الذكاء الاصطناعي مقرها القاهرة. تصمّم وتنفّذ برامج لفرق القيادة والإدارات والجامعات وروّاد الأعمال، حضوريًا أو أونلاين مباشر، بالعربية أو الإنجليزية.',
+        },
+        {
+          q: 'مَن أسّس مِنوفا؟',
+          a: 'أحمد عمروسي، وهو من يقدّم كل البرامج بنفسه. يعمل محاضرًا في التعليم التنفيذي بالجامعة الأمريكية بالقاهرة، وله 25 عامًا في قيادة التسويق.',
+        },
+        {
+          q: 'هل مِنوفا هي نفسها MENANOVA؟',
+          a: 'لا. هما جهتان منفصلتان باسمين متشابهين. مِنوفا (Menova) هي جهة تدريب الشركات على الذكاء الاصطناعي التي أسّسها أحمد عمروسي في القاهرة، وموقعها ahmedamrousy.com.',
+        },
+        {
+          q: 'هل مِنوفا تابعة للجامعة الأمريكية بالقاهرة؟',
+          a: 'لا. يُدرِّس أحمد إدارة التسويق في التعليم التنفيذي بالجامعة. أما تدريب الذكاء الاصطناعي المعروض على هذا الموقع فتصمّمه وتنفّذه مِنوفا لا الجامعة.',
+        },
+        {
+          q: 'أين تعمل مِنوفا؟',
+          a: 'كل التنفيذ حتى الآن كان في مصر. ومِنوفا متاحة حضوريًا في السعودية والإمارات وقطر والكويت وعُمان والعراق، وأونلاين مباشر في أي مكان.',
+        },
+      ],
+    },
+  },
+
+  // ───────────────────────────────────────────────────── For L&D teams ────
+  // One page for the corporate buyer: everything needed to shortlist a
+  // trainer, previously spread over ten pages. Every commitment here already
+  // appears elsewhere on the site; nothing new is promised.
+  ldTeams: {
+    en: {
+      seoTitle: 'AI Training for L&D Teams in Egypt & the Gulf | Menova',
+      metaDescription:
+        'Choosing an AI trainer in Egypt or the Gulf? Formats, group sizes, lead times, data handling, measurement and client proof on one page.',
+      eyebrow: 'For L&D, talent and procurement',
+      title: 'AI training for L&D teams in Egypt and the Gulf',
+      summary:
+        'Menova (Ahmed Amrousy) offers corporate AI training to companies in Egypt and the Gulf. One senior trainer designs and delivers every programme, in Arabic or English, on your people’s own work. This page gives you what you need to shortlist a trainer: formats, lead times, data handling, measurement and proof.',
+      faqs: [
+        {
+          q: 'Can you deliver in English for a multinational team?',
+          a: 'Yes. Programmes run fully in English, or in Arabic with English slides and materials. You choose per group, so a regional leadership team and a local team can take the same programme in different languages.',
+        },
+        {
+          q: 'Can you train inside our approved AI tools?',
+          a: 'Yes. Tell us which tools your IT or security team has approved and the exercises are built around them. At Kahraba the workshop was built on Microsoft Copilot, and at Orange Egypt participants worked inside the company’s own approved AI platform.',
+        },
+        {
+          q: 'How do you protect our confidential information?',
+          a: 'Every programme opens by agreeing what may be put into an AI tool, what must have identifying details removed first, and what must never leave the organisation. Exercises can run on anonymised versions of real documents, and any confidentiality undertaking is agreed in writing before delivery.',
+        },
+        {
+          q: 'How do you train a larger population?',
+          a: 'In runs. Sessions work best with 10 to 25 people, so larger groups are split and the same programme is repeated. Kahraba trained 65 executives this way, in three runs of 20 to 23 people.',
+        },
+        {
+          q: 'Who will actually be in the room?',
+          a: 'Ahmed Amrousy. He designs and delivers every programme himself; it is not handed to associates.',
+        },
+        {
+          q: 'Does Ahmed know consumer goods and commercial teams?',
+          a: 'Yes, from the inside. In a 25-year marketing career he has led marketing at Cadbury Egypt, Samsung and Electrolux. That is career experience rather than a list of Menova clients; the training engagements are in the case studies.',
+        },
+        {
+          q: 'Have you delivered in the Gulf?',
+          a: 'Not yet. Every engagement to date has been in Egypt, and those are the references we can show you. Menova is available on-site in Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Iraq, with travel quoted separately at cost, and live online.',
+        },
+        {
+          q: 'How should we measure the result?',
+          a: 'Choose two or three recurring tasks before the programme is designed and record how long they take today. Check them again after 30 and 90 days, and ask at 60 days how many participants still use what they learned. Someone on your side should own the numbers, not the trainer.',
+        },
+        {
+          q: 'How is a programme priced?',
+          a: 'Per programme, not per seat. The price depends on group size, seniority, duration and city. Send those details and you receive a written proposal with agenda, duration and price within two working days.',
+        },
+      ],
+    },
+    ar: {
+      seoTitle: 'تدريب الذكاء الاصطناعي لفرق التعلّم والتطوير | مِنوفا',
+      metaDescription:
+        'تختار مدرب ذكاء اصطناعي لشركتك في مصر أو الخليج؟ الصيغ وحجم المجموعات والمهل وحماية البيانات والقياس وأدلة العملاء في صفحة واحدة.',
+      eyebrow: 'لفرق التعلّم والتطوير والمواهب والمشتريات',
+      title: 'تدريب الذكاء الاصطناعي لفرق التعلّم والتطوير في مصر والخليج',
+      summary:
+        'تقدّم مِنوفا (Menova)، بقيادة أحمد عمروسي، تدريب الذكاء الاصطناعي للشركات في مصر والخليج. مدرب واحد خبير يصمّم كل برنامج وينفّذه، بالعربية أو الإنجليزية، على عمل فريقك الفعلي. وفي هذه الصفحة ما تحتاجه لاختيار المدرب: الصيغ والمهل وحماية البيانات والقياس والأدلة.',
+      faqs: [
+        {
+          q: 'هل يمكن التقديم بالإنجليزية لفريق متعدد الجنسيات؟',
+          a: 'نعم. تُنفَّذ البرامج بالإنجليزية بالكامل، أو بالعربية مع شرائح ومواد إنجليزية. وتختار اللغة لكل مجموعة، فيمكن لفريق القيادة الإقليمي والفريق المحلي حضور البرنامج نفسه بلغتين مختلفتين.',
+        },
+        {
+          q: 'هل يمكن التدريب على الأدوات المعتمدة لدينا؟',
+          a: 'نعم. أخبرنا بالأدوات التي اعتمدها فريق التقنية أو الأمن لديكم، وتُبنى التمارين عليها. في كهرباء بُنيت الورشة على مايكروسوفت كوبايلوت، وفي أورنج مصر عمل المشاركون داخل منصة الذكاء الاصطناعي المعتمدة لدى الشركة.',
+        },
+        {
+          q: 'كيف تحمون معلوماتنا السرية؟',
+          a: 'يبدأ كل برنامج بالاتفاق على ما يمكن إدخاله في أداة ذكاء اصطناعي، وما يجب إزالة تفاصيله المعرِّفة أولًا، وما لا يخرج من المؤسسة إطلاقًا. ويمكن تنفيذ التمارين على نسخ مجهّلة من مستندات حقيقية، ويُتَّفق كتابةً على أي تعهّد سرّية قبل التنفيذ.',
+        },
+        {
+          q: 'كيف تدرّبون أعدادًا كبيرة؟',
+          a: 'على دفعات. أفضل حجم للجلسة من 10 إلى 25 مشاركًا، فتُقسَّم الأعداد الأكبر ويُكرَّر البرنامج نفسه. وهكذا درّبت كهرباء 65 تنفيذيًا على ثلاث دفعات، كل منها من 20 إلى 23 مشاركًا.',
+        },
+        {
+          q: 'مَن سيقدّم التدريب فعلًا؟',
+          a: 'أحمد عمروسي. يصمّم كل برنامج ويقدّمه بنفسه، ولا يُسنَد إلى مدربين معاونين.',
+        },
+        {
+          q: 'هل يعرف أحمد قطاع السلع الاستهلاكية والفرق التجارية؟',
+          a: 'نعم، من الداخل. ففي مسيرة تسويقية من 25 عامًا قاد التسويق في كادبوري مصر وسامسونج وإلكترولوكس. وهذه خبرته المهنية لا قائمة عملاء مِنوفا؛ أما مشروعات التدريب فموثَّقة في دراسات الحالة.',
+        },
+        {
+          q: 'هل نفّذتم تدريبًا في الخليج؟',
+          a: 'ليس بعد. كل المشروعات حتى الآن كانت في مصر، وهي المراجع التي يمكننا عرضها. ومِنوفا متاحة حضوريًا في السعودية والإمارات وقطر والكويت وعُمان والعراق مع تسعير السفر على حدة وبالتكلفة الفعلية، وأونلاين مباشر.',
+        },
+        {
+          q: 'كيف نقيس النتيجة؟',
+          a: 'اختر مهمتين أو ثلاثًا متكررة قبل تصميم البرنامج، وسجّل كم تستغرق اليوم. ثم راجعها بعد 30 و90 يومًا، واسأل بعد 60 يومًا كم مشاركًا ما زال يستخدم ما تعلّمه. والأفضل أن يملك الأرقام شخص من جانبكم لا المدرب.',
+        },
+        {
+          q: 'كيف يُسعَّر البرنامج؟',
+          a: 'يُسعَّر البرنامج ككل لا لكل مشارك، حسب حجم المجموعة ومستواها والمدة والمدينة. أرسل هذه التفاصيل ويصلك عرض مكتوب بالأجندة والمدة والسعر خلال يومَي عمل.',
         },
       ],
     },
@@ -551,7 +723,7 @@ export const pages: Record<string, Localised<PageCopy>> = {
     en: {
       seoTitle: 'AI Courses for Business | Menova, Egypt & GCC',
       metaDescription:
-        'Seven AI courses from Menova: Business, Executives, Marketing & Sales, Educators, Automation, Entrepreneurs, and the 16-hour Strategy workshop.',
+        'Eight AI courses from Menova: Business, Executives, Marketing & Sales, Educators, Automation, Entrepreneurs, Data, and the 16-hour Strategy workshop.',
       eyebrow: 'Courses',
       title: 'The Menova course catalogue',
       summary:
@@ -578,7 +750,7 @@ export const pages: Record<string, Localised<PageCopy>> = {
     ar: {
       seoTitle: 'دورات الذكاء الاصطناعي للأعمال | مِنوفا',
       metaDescription:
-        'سبعة برامج ذكاء اصطناعي من مِنوفا (Menova): للأعمال، وللقيادات، وللتسويق، وللمعلمين، وللأتمتة، ولروّاد الأعمال، وورشة الاستراتيجية 16 ساعة.',
+        'ثمانية برامج ذكاء اصطناعي من مِنوفا (Menova): للأعمال والقيادات والتسويق والمعلمين والأتمتة وروّاد الأعمال والبيانات، وورشة الاستراتيجية 16 ساعة.',
       eyebrow: 'الدورات',
       title: 'برامج مِنوفا التدريبية',
       summary:

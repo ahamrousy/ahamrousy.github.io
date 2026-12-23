@@ -330,8 +330,8 @@ export const logoWall = [
 export const frameworks = {
   pocab: {
     acronym: 'POCAB',
-    expansion: 'Persona · Objective · Audience · Context · Boundaries',
-    expansionAr: 'الشخصية · الهدف · الجمهور · السياق · الحدود',
+    expansion: 'Persona · Objective · Context · Audience · Boundaries',
+    expansionAr: 'الشخصية · الهدف · السياق · الجمهور · الحدود',
     use: {
       en: 'Structures a single prompt so the model behaves like a named expert working to a defined brief.',
       ar: 'يُبنى به الأمر الواحد بحيث يتصرف النموذج كخبير محدَّد يعمل وفق إحاطة واضحة.',

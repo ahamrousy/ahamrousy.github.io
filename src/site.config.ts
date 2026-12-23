@@ -23,6 +23,8 @@ export const contact = {
   /** Human-readable, used in visible text and tel: links. */
   whatsappDisplay: '+20 100 124 0186',
   linkedin: 'https://www.linkedin.com/in/ahmed-amrousy/',
+  /** Menova's own company page — the Organization's sameAs, never the Person's. */
+  linkedinCompany: 'https://www.linkedin.com/company/menova-world/',
   /**
    * Formspree form ID (the part after formspree.io/f/), e.g. "xdorwkqz".
    * Leave empty and the contact form still works — it composes a mailto from

@@ -5,20 +5,22 @@ export interface NavItem {
   label: UIKey;
 }
 
-/** Header navigation. Deliberately short — six items is the readable limit. */
+/** Header navigation. Deliberately short — six items is the readable limit.
+ *  Contact is not one of them: the header's button already goes there. */
 export const primaryNav: NavItem[] = [
   { key: 'about', label: 'nav.about' },
   { key: 'courses', label: 'nav.courses' },
+  { key: 'for-ld-teams', label: 'nav.ldTeams' },
   { key: 'method', label: 'nav.method' },
   { key: 'case-studies', label: 'nav.cases' },
   { key: 'insights', label: 'nav.insights' },
-  { key: 'contact', label: 'nav.contact' },
 ];
 
 /** Mobile disclosure shows everything, including the pages the header drops. */
 export const mobileNav: NavItem[] = [
   { key: '', label: 'nav.home' },
-  ...primaryNav.slice(0, 5),
+  ...primaryNav,
+  { key: 'menova', label: 'nav.menova' },
   { key: 'training-in-action', label: 'nav.inAction' },
   { key: 'speaking', label: 'nav.speaking' },
   { key: 'podcast', label: 'nav.podcast' },
@@ -26,6 +28,8 @@ export const mobileNav: NavItem[] = [
 ];
 
 export const footerExplore: NavItem[] = [
+  { key: 'menova', label: 'nav.menova' },
+  { key: 'for-ld-teams', label: 'nav.ldTeams' },
   { key: 'about', label: 'nav.about' },
   { key: 'training-in-action', label: 'nav.inAction' },
   { key: 'method', label: 'nav.method' },

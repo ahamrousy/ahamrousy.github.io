@@ -31,8 +31,9 @@ export const GET: APIRoute = async () => {
 
 > ${person.bios.en.short}
 
-Menova is an AI-for-Business training practice founded by Ahmed Amrousy, based in Cairo, Egypt.
-It delivers seven AI programmes to companies, universities, entrepreneurs and
+Menova is a corporate AI training practice founded and led by Ahmed Amrousy, based in Cairo, Egypt.
+It is not affiliated with MENANOVA, a separate organisation with a similar name.
+It delivers eight AI programmes to companies, universities, entrepreneurs and
 government-related organisations in Egypt, Iraq, Saudi Arabia, the UAE, Qatar, Kuwait and Oman, in Arabic or English. The
 programmes are hands-on first, run on the participants' own material.
 

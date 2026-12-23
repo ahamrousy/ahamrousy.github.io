@@ -1,0 +1,191 @@
+---
+import type { Locale } from '~/site.config';
+import { contact, mailtoUrl } from '~/site.config';
+import { absolute, asset, path } from '~/i18n/routing';
+import { useTranslations } from '~/i18n/ui';
+import { entriesFor } from '~/i18n/content';
+import { copy } from '~/data/pages';
+import {
+  graph,
+  personSchema,
+  organizationSchema,
+  offerCatalogSchema,
+  breadcrumbSchema,
+  faqSchema,
+  ORG_ID,
+} from '~/lib/schema';
+
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import Breadcrumbs from '~/components/Breadcrumbs.astro';
+import PageHeader from '~/components/PageHeader.astro';
+import LogoWall from '~/components/LogoWall.astro';
+import Faq from '~/components/Faq.astro';
+import CtaBand from '~/components/CtaBand.astro';
+
+interface Props {
+  lang: Locale;
+}
+const { lang } = Astro.props;
+const ar = lang === 'ar';
+const t = useTranslations(lang);
+const c = copy('menova', lang);
+
+/**
+ * The company, as distinct from the founder.
+ *
+ * /about/ is about Ahmed. Until this page existed nothing on the web said what
+ * Menova is on its own terms, and Google's AI Mode filled the gap with
+ * MENANOVA. Keep the summary here word-for-word consistent with the LinkedIn
+ * page, Google Business Profile and directory listings.
+ */
+const courses = await entriesFor('courses', lang);
+
+const facts = ar
+  ? [
+      ['الاسم', 'مِنوفا (Menova)'],
+      ['النشاط', 'تدريب الشركات على الذكاء الاصطناعي'],
+      ['المؤسس والمدرب الرئيسي', 'أحمد عمروسي'],
+      ['المقر', 'القاهرة، مصر'],
+      ['نطاق العمل', 'مصر والسعودية والإمارات وقطر والكويت وعُمان والعراق، وأونلاين مباشر'],
+      ['اللغات', 'العربية والإنجليزية'],
+    ]
+  : [
+      ['Name', 'Menova (مِنوفا)'],
+      ['What it does', 'Corporate AI training'],
+      ['Founder and lead trainer', 'Ahmed Amrousy'],
+      ['Based in', 'Cairo, Egypt'],
+      ['Works in', 'Egypt, Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Iraq, and live online'],
+      ['Languages', 'Arabic and English'],
+    ];
+
+const principles = ar
+  ? [
+      ['مدرب واحد يصمّم وينفّذ', 'مَن تتحدث معه قبل التعاقد هو مَن يقف في القاعة. لا يُسنَد التدريب إلى معاونين.'],
+      ['على عملكم لا على أمثلة عامة', '70% من كل جلسة تطبيق عملي على مهام المشاركين ومستنداتهم، بعد الاتفاق على حدود البيانات.'],
+      ['أُطر تبقى بعد تغيّر الأدوات', 'يصف إطارا POCAB وGCSE-F كيف تُصاغ الإحاطة لأي نموذج، فتبقى المهارة حين تتغيّر الواجهات.'],
+    ]
+  : [
+      ['One trainer, from brief to room', 'The person you speak to before you commit is the person who teaches. Delivery is not handed to associates.'],
+      ['Your work, not generic examples', '70% of every session is hands-on, using participants’ own tasks and documents once the data rules are agreed.'],
+      ['Methods that outlast the tools', 'POCAB and GCSE-F describe how to brief any AI model, so the skill survives when the software changes.'],
+    ];
+
+const crumbs = [{ name: t('nav.home'), key: '' }];
+const jsonLd = graph([
+  organizationSchema(lang),
+  personSchema(lang),
+  {
+    '@type': 'AboutPage',
+    '@id': `${absolute(path('menova', lang))}#page`,
+    url: absolute(path('menova', lang)),
+    name: c.title,
+    description: c.summary,
+    inLanguage: lang,
+    mainEntity: { '@id': ORG_ID },
+  },
+  breadcrumbSchema([...crumbs, { name: c.title, key: 'menova' }], lang),
+  offerCatalogSchema(courses.map((e) => ({ slug: e.slug, title: e.data.title })), lang),
+  faqSchema(c.faqs ?? []),
+]);
+---
+
+<BaseLayout lang={lang} routeKey="menova" title={c.seoTitle} description={c.metaDescription} jsonLd={jsonLd}>
+  <Breadcrumbs lang={lang} crumbs={crumbs} current={c.title} />
+  <PageHeader lang={lang} eyebrow={c.eyebrow} title={c.title} summary={c.summary} />
+
+  <section class="section section--tight" aria-labelledby="facts-heading">
+    <div class="container menova-facts">
+      <div>
+        <h2 id="facts-heading">{ar ? 'حقائق أساسية' : 'Key facts'}</h2>
+        <dl class="spec">
+          {facts.map(([label, value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}
+          <div>
+            <dt>{ar ? 'البريد' : 'Email'}</dt>
+            <dd><a href={mailtoUrl('Menova — enquiry')}>{contact.email}</a></dd>
+          </div>
+          <div>
+            <dt>LinkedIn</dt>
+            <dd><a href={contact.linkedinCompany} rel="noopener" target="_blank">{ar ? 'صفحة مِنوفا' : 'Menova company page'}</a></dd>
+          </div>
+        </dl>
+      </div>
+      <img
+        src={asset('images/menova-logo.png')}
+        alt={ar ? 'شعار مِنوفا' : 'Menova logo'}
+        width="800"
+        height="678"
+        loading="lazy"
+        decoding="async"
+      />
+    </div>
+  </section>
+
+  <section class="section section--tinted" aria-labelledby="principles-heading">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="principles-heading">{ar ? 'كيف تعمل مِنوفا' : 'How Menova works'}</h2>
+      </div>
+      <div class="grid grid--3">
+        {principles.map(([title, text]) => <article class="card"><h3>{title}</h3><p>{text}</p></article>)}
+      </div>
+      <p style="margin-block-start:1.5rem">
+        <a class="btn btn--ghost" href={path('for-ld-teams', lang)}>
+          {ar ? 'معلومات لفرق التعلّم والتطوير' : 'Information for L&D teams'}
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="programmes-heading">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="programmes-heading">{ar ? 'برامج مِنوفا' : 'Menova programmes'}</h2>
+      </div>
+      <dl class="spec">
+        {
+          courses.map((course) => (
+            <div>
+              <dt><a href={path(`courses/${course.slug}`, lang)}>{course.data.title}</a></dt>
+              <dd>{course.data.duration}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </div>
+  </section>
+
+  <LogoWall lang={lang} />
+
+  <section class="section" aria-labelledby="menova-faq-heading">
+    <div class="container container--narrow">
+      <h2 id="menova-faq-heading" style="margin-block-end:1.5rem">{t('heading.faq')}</h2>
+      <Faq lang={lang} faqs={c.faqs ?? []} showHeading={false} />
+      <p style="margin-block-start:1.5rem">
+        <a class="btn btn--ghost" href={path('about', lang)}>{ar ? 'من هو أحمد عمروسي؟' : 'Who is Ahmed Amrousy?'}</a>
+      </p>
+    </div>
+  </section>
+
+  <CtaBand lang={lang} />
+</BaseLayout>
+
+<style>
+  .menova-facts {
+    display: grid;
+    gap: var(--space-l);
+    align-items: center;
+  }
+  .menova-facts h2 {
+    margin-block-end: var(--space-s);
+  }
+  .menova-facts > img {
+    width: min(100%, 16rem);
+    height: auto;
+    justify-self: center;
+  }
+  @media (min-width: 900px) {
+    .menova-facts {
+      grid-template-columns: 2fr 1fr;
+    }
+  }
+</style>

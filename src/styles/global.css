@@ -932,6 +932,16 @@ html[dir='rtl'] .site-footer h2 {
   border-radius: var(--radius-l);
   padding: var(--space-xl);
 }
+/* The outline button is drawn in ink, which vanishes on the dark band. */
+.cta-band .btn--secondary {
+  color: #fff;
+  background: transparent;
+  border-color: rgb(255 255 255 / 0.6);
+}
+.cta-band .btn--secondary:hover {
+  background: rgb(255 255 255 / 0.12);
+  border-color: #fff;
+}
 .cta-band h2 {
   color: #fff;
   margin-block-end: var(--space-xs);
@@ -971,6 +981,7 @@ html[dir='rtl'] .site-footer h2 {
 
 .hero .eyebrow,
 .hero h1,
+.hero .hero__tagline,
 .hero .lede,
 .hero .btn-row,
 .page-header .eyebrow,
@@ -985,6 +996,9 @@ html[dir='rtl'] .site-footer h2 {
 .hero h1,
 .page-header h1 {
   animation-delay: 0.1s;
+}
+.hero .hero__tagline {
+  animation-delay: 0.45s;
 }
 .hero .lede,
 .page-header .lede {
@@ -1009,6 +1023,7 @@ html[dir='rtl'] .site-footer h2 {
 @media (prefers-reduced-motion: reduce) {
   .hero .eyebrow,
   .hero h1,
+  .hero .hero__tagline,
   .hero .lede,
   .hero .btn-row,
   .hero__portrait,
@@ -1045,10 +1060,6 @@ html[dir='rtl'] .site-footer h2 {
   border-radius: 2px;
   margin-block-end: 0.85rem;
   background: linear-gradient(90deg, var(--coral) 0%, var(--green) 100%);
-}
-html[dir='rtl'] .section-head > h2::before {
-  margin-inline-start: auto;
-  margin-inline-end: 0;
 }
 .section--ink .section-head > h2::before {
   background: linear-gradient(90deg, var(--green-bright) 0%, var(--coral) 100%);
