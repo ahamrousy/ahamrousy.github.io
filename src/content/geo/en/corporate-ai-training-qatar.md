@@ -12,7 +12,7 @@ secondaryKeywords:
   - Arabic AI training Qatar
   - تدريب الذكاء الاصطناعي للشركات في قطر
 summary: >-
-  Menova delivers corporate AI training in Qatar, led by Ahmed Amrousy — Executive Education
+  Menova offers corporate AI training in Qatar, led by Ahmed Amrousy — Executive Education
   Instructor at the American University in Cairo and founder of Menova. Programmes are available
   on-site in Doha, Lusail, Education City and across the country, or live online, delivered verbally
   in Arabic with English materials and 70% hands-on. Leadership teams usually start with the one-day

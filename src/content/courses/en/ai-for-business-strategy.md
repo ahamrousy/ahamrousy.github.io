@@ -16,8 +16,8 @@ summary: >-
   Executive Education Instructor at the American University in Cairo and a DBA candidate at Ain
   Shams University. It combines SOSTAC, Playing to Win and the Strategy Cockpit Canvas to take a
   leadership team from scattered AI activity to one written, sequenced and costed AI strategy. The
-  workshop is usually delivered across two days, on-site in Egypt, Saudi Arabia and the UAE, or live
-  online.
+  workshop usually runs across two days and is available on-site in Egypt, Saudi Arabia and the
+  UAE, or live online.
 updated: 2026-08-24
 order: 6
 flagship: true

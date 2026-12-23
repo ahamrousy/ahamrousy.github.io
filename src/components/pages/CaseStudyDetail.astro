@@ -4,14 +4,21 @@ import type { Locale } from '~/site.config';
 import { render } from 'astro:content';
 import { asset, path } from '~/i18n/routing';
 import { useTranslations } from '~/i18n/ui';
-import { entryFor } from '~/i18n/content';
+import { entryFor, siblingsOf } from '~/i18n/content';
 import { copy } from '~/data/pages';
-import { graph, personSchema, organizationSchema, breadcrumbSchema } from '~/lib/schema';
+import {
+  graph,
+  personSchema,
+  organizationSchema,
+  breadcrumbSchema,
+  caseStudySchema,
+} from '~/lib/schema';
 
 import BaseLayout from '~/layouts/BaseLayout.astro';
 import Breadcrumbs from '~/components/Breadcrumbs.astro';
 import PageHeader from '~/components/PageHeader.astro';
 import CtaBand from '~/components/CtaBand.astro';
+import RelatedLinks from '~/components/RelatedLinks.astro';
 
 interface Props {
   lang: Locale;
@@ -24,6 +31,7 @@ const d = entry.data;
 const { Content } = await render(entry);
 
 const relatedCourse = d.relatedCourse ? await entryFor('courses', lang, d.relatedCourse) : undefined;
+const more = await siblingsOf('caseStudies', lang, slug);
 
 const crumbs = [
   { name: t('nav.home'), key: '' },
@@ -33,6 +41,7 @@ const jsonLd = graph([
   personSchema(lang),
   organizationSchema(lang),
   breadcrumbSchema([...crumbs, { name: d.title, key: `case-studies/${slug}` }], lang),
+  caseStudySchema({ title: d.title, description: d.summary, slug, client: d.client, updated: d.updated }, lang),
 ]);
 ---
 
@@ -128,6 +137,16 @@ const jsonLd = graph([
       </aside>
     </div>
   </section>
+
+  <RelatedLinks
+    id="more-cases"
+    heading={lang === 'ar' ? 'مشاريع أخرى' : 'More projects'}
+    links={more.map((item) => ({
+      href: path(`case-studies/${item.slug}`, lang),
+      label: item.data.title,
+      note: item.data.sector,
+    }))}
+  />
 
   <CtaBand lang={lang} subject={d.programme} />
 </BaseLayout>

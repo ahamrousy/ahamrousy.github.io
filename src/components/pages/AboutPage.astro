@@ -98,7 +98,6 @@ const inAction = [
         </div>
       </div>
       <aside>
-        {/* TODO: replace with the real headshot — see public/images/README.md */}
         <img
           class="hero__portrait"
           src={asset('images/ahmed-amrousy-headshot.webp')}
@@ -157,6 +156,12 @@ const inAction = [
           ))
         }
       </div>
+      <p class="tag-row" style="margin-block-start:1.5rem">
+        <a class="btn btn--ghost" href={path('training-in-action', lang)}>
+          {lang === 'ar' ? 'كل صور التدريبات' : 'See all training photos'}
+        </a>
+        <a class="btn btn--ghost" href={path('menova', lang)}>{t('nav.menova')}</a>
+      </p>
     </div>
   </section>
 

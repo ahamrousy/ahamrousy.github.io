@@ -329,6 +329,36 @@ export function articleSchema(article: ArticleSchemaInput, lang: Locale): Json {
   };
 }
 
+interface CaseStudySchemaInput {
+  title: string;
+  description: string;
+  slug: string;
+  client: string;
+  updated: Date;
+}
+
+/**
+ * A case study is an article about a named client. No datePublished: the
+ * content model only records when a page was last updated.
+ */
+export function caseStudySchema(study: CaseStudySchemaInput, lang: Locale): Json {
+  const url = absolute(path(`case-studies/${study.slug}`, lang));
+  return {
+    '@type': 'Article',
+    '@id': `${url}#article`,
+    headline: study.title,
+    description: study.description,
+    url,
+    inLanguage: lang,
+    dateModified: study.updated.toISOString().slice(0, 10),
+    author: { '@id': PERSON_ID },
+    publisher: { '@id': ORG_ID },
+    about: { '@type': 'Organization', name: study.client },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+    image: absolute(asset(`og/case-studies-${study.slug}.png`)),
+  };
+}
+
 export function podcastSchema(lang: Locale): Json {
   return clean({
     '@type': 'PodcastSeries',

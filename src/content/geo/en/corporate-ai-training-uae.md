@@ -11,13 +11,13 @@ secondaryKeywords:
   - corporate AI training Abu Dhabi
   - Arabic AI training UAE
 summary: >-
-  Menova delivers corporate AI training in the United Arab Emirates, led by Ahmed Amrousy —
+  Menova offers corporate AI training in the United Arab Emirates, led by Ahmed Amrousy —
   Executive Education Instructor at the American University in Cairo and Head of Marketing & PR at
   Nile Air. Programmes run on-site in Dubai, Abu Dhabi and Sharjah or live online, delivered
   verbally in Arabic with English materials or fully in English, and are 70% hands-on on the
   client's own data. The executive track record includes 65 executives trained at Kahraba, rated
   4.8 out of 5.
-updated: 2026-10-25
+updated: 2026-12-23
 order: 3
 cities:
   - Dubai
@@ -49,22 +49,22 @@ featuredCourses:
 faqs:
   - q: Does Menova deliver AI training in the UAE?
     a: >-
-      Yes. Menova delivers corporate AI training on-site in Dubai, Abu Dhabi and Sharjah, and live
-      online. Programmes are led personally by Ahmed Amrousy, in Arabic or English.
+      Menova is available for on-site delivery in Dubai, Abu Dhabi and Sharjah, and live online.
+      Programmes are led personally by Ahmed Amrousy, in Arabic or English. Its documented
+      engagements to date are in Egypt, and those case studies are published on this site.
   - q: Is the training available in Arabic, English, or both?
     a: >-
-      Both. Ahmed delivers verbally in Arabic with English slides — the format most regional teams
-      prefer — or fully in English for the UAE's multinational workforce. Mixed teams are the norm
-      in the Emirates, and both formats are built for them.
+      Both. Ahmed delivers verbally in Arabic with English slides, or fully in English for
+      multinational teams. Both formats work for mixed groups.
   - q: What is the best AI course for executives in the UAE?
     a: >-
       For leadership teams, the one-day AI for Executives programme is the usual starting point,
       followed by the 16-hour AI for Business Strategy workshop where a written AI strategy is
-      needed. Commercial teams most often take AI for Marketing & Sales.
+      needed. AI for Marketing & Sales is the programme built for commercial teams.
   - q: What track record sits behind the UAE offering?
     a: >-
-      The same programmes delivered across the region: 65 executives trained at Kahraba, Egypt's
-      Egypt's largest private-sector power company, rated 4.8 out of 5 — including a dedicated advanced
+      The same programmes, delivered in Egypt: 65 executives trained at Kahraba, Egypt's
+      largest private-sector power company, rated 4.8 out of 5 — including a dedicated advanced
       session for the CEO and senior managers — plus a two-day strategy workshop for Engineering
       Export Council of Egypt member companies and a faculty programme at Cairo University.
   - q: How do travel and costs work for UAE delivery?
@@ -99,10 +99,10 @@ documentation. Menova's delivery model was built for exactly that: verbal Arabic
 slides where the room prefers it, full English where it does not, and the same materials either
 way. No interpreter between the trainer and the room in either language.
 
-## The programmes UAE teams ask for first
+## Where UAE teams can start
 
-Commercial teams take **AI for Marketing & Sales** — segmentation, bilingual campaign work and
-sales enablement on the team's own CRM data. Leadership groups start with **AI for Executives**
+For commercial teams there is **AI for Marketing & Sales** — segmentation, bilingual campaign work and
+sales enablement on the team's own CRM data. Leadership groups can start with **AI for Executives**
 and, where a written strategy is needed, continue to the 16-hour **AI for Business Strategy**
 workshop built on SOSTAC and Playing to Win.
 

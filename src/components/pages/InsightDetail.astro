@@ -4,7 +4,7 @@ import type { Locale } from '~/site.config';
 import { render } from 'astro:content';
 import { path } from '~/i18n/routing';
 import { useTranslations } from '~/i18n/ui';
-import { entryFor } from '~/i18n/content';
+import { entryFor, siblingsOf } from '~/i18n/content';
 import { copy } from '~/data/pages';
 import { person } from '~/data/person';
 import {
@@ -20,6 +20,7 @@ import BaseLayout from '~/layouts/BaseLayout.astro';
 import Breadcrumbs from '~/components/Breadcrumbs.astro';
 import Faq from '~/components/Faq.astro';
 import CtaBand from '~/components/CtaBand.astro';
+import RelatedLinks from '~/components/RelatedLinks.astro';
 import LastUpdated from '~/components/LastUpdated.astro';
 
 interface Props {
@@ -33,6 +34,7 @@ const d = entry.data;
 const { Content } = await render(entry);
 
 const relatedCourse = d.relatedCourse ? await entryFor('courses', lang, d.relatedCourse) : undefined;
+const more = await siblingsOf('insights', lang, slug);
 
 const crumbs = [
   { name: t('nav.home'), key: '' },
@@ -117,6 +119,12 @@ const dateFormat = new Intl.DateTimeFormat(lang === 'ar' ? 'ar-EG-u-nu-latn' : '
       </section>
     )
   }
+
+  <RelatedLinks
+    id="more-insights"
+    heading={lang === 'ar' ? 'مقالات أخرى' : 'More articles'}
+    links={more.map((item) => ({ href: path(`insights/${item.slug}`, lang), label: item.data.title }))}
+  />
 
   <CtaBand lang={lang} />
 </BaseLayout>

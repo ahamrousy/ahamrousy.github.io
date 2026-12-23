@@ -36,6 +36,8 @@ const featured = d.featuredCourses
   .map((courseSlug) => allCourses.find((course) => course.slug === courseSlug))
   .filter((course): course is (typeof allCourses)[number] => Boolean(course));
 
+const otherRegions = (await entriesFor('geo', lang)).filter((item) => item.slug !== slug);
+
 const crumbs = [{ name: t('nav.home'), key: '' }];
 
 /**
@@ -111,7 +113,7 @@ const jsonLd = graph([
         <div class="container">
           <div class="section-head">
             <h2 id="geo-courses">
-              {lang === 'ar' ? `البرامج الأكثر طلبًا في ${d.region}` : `Most requested in ${d.region}`}
+              {lang === 'ar' ? `برامج مقترحة لشركات ${d.region}` : `Recommended programmes for ${d.region}`}
             </h2>
           </div>
           <div class="grid grid--3">
@@ -134,6 +136,29 @@ const jsonLd = graph([
       </section>
     )
   }
+
+  <section class="section section--tight" aria-labelledby="geo-others">
+    <div class="container">
+      <h2 id="geo-others" style="font-size:var(--step-1)">
+        {lang === 'ar' ? 'متاح أيضًا في' : 'Also available in'}
+      </h2>
+      <div class="tag-row" style="margin-block-start:0.75rem">
+        {
+          otherRegions.map((item) => (
+            <a class="pill pill--neutral" href={path(item.slug, lang)} style="text-decoration:none">
+              {item.data.region}
+            </a>
+          ))
+        }
+      </div>
+      <p style="margin-block-start:1.5rem">
+        <a class="btn btn--ghost" href={path('for-ld-teams', lang)}>
+          {lang === 'ar' ? 'دليل فرق التعلّم والتطوير' : 'Guide for L&D teams'}
+        </a>
+        <a class="btn btn--ghost" href={path('menova', lang)}>{t('nav.menova')}</a>
+      </p>
+    </div>
+  </section>
 
   <LogoWall lang={lang} />
 

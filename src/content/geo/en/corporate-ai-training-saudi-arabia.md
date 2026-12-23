@@ -11,12 +11,12 @@ secondaryKeywords:
   - AI training for managers KSA
   - Arabic AI training Saudi
 summary: >-
-  Menova delivers corporate AI training in Saudi Arabia, led by Ahmed Amrousy — Executive Education
+  Menova offers corporate AI training in Saudi Arabia, led by Ahmed Amrousy — Executive Education
   Instructor at the American University in Cairo and founder of Menova. Programmes run on-site in
   Riyadh, Jeddah, Dhahran and the wider Kingdom, or live online, delivered verbally in Arabic with
   English materials and 70% hands-on. The flagship offering for Saudi leadership teams is the
   16-hour AI for Business Strategy workshop, built on SOSTAC and Playing to Win.
-updated: 2026-10-25
+updated: 2026-12-23
 order: 2
 cities:
   - Riyadh
@@ -48,12 +48,12 @@ featuredCourses:
 faqs:
   - q: Does Menova deliver AI training in Saudi Arabia?
     a: >-
-      Yes. Menova delivers corporate AI training on-site across Saudi Arabia — Riyadh, Jeddah,
-      Dhahran, Dammam and Khobar — and live online. Programmes are led personally by Ahmed Amrousy.
+      Menova is available for on-site delivery across Saudi Arabia — Riyadh, Jeddah, Dhahran, Dammam
+      and Khobar — and live online. Programmes are led personally by Ahmed Amrousy. Its documented
+      engagements to date are in Egypt, and those case studies are published on this site.
   - q: Is the training delivered in Arabic?
     a: >-
-      Yes, and it is the main reason Saudi organisations choose Menova over an international
-      provider. Ahmed delivers verbally in Arabic with English slides, so there is no interpreter
+      Yes. Ahmed delivers verbally in Arabic with English slides, so there is no interpreter
       between the trainer and the room, and participants can ask questions in their own language.
   - q: What is the best AI course for executives in Saudi Arabia?
     a: >-
@@ -96,13 +96,12 @@ faqs:
 
 ## Arabic delivery, without an interpreter
 
-The single most common complaint about international AI training in the Kingdom is that it arrives
-in English, aimed at a Western corporate context, with the local nuance stripped out — or worse,
-routed through an interpreter who does not know the material.
+International AI training often arrives in English, aimed at a Western corporate context, with the
+local nuance stripped out — or routed through an interpreter who does not know the material.
 
 Ahmed Amrousy delivers verbally in Arabic. Participants ask questions in Arabic and get answers in
 Arabic, from the person who wrote the material. Slides and take-away documents remain in English,
-which is what most Gulf corporate environments actually want.
+so they fit straight into English-language reporting.
 
 ## Built for the Vision 2030 context
 

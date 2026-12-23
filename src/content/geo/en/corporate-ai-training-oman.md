@@ -11,7 +11,7 @@ secondaryKeywords:
   - AI training for employees Oman
   - Arabic AI training Oman
 summary: >-
-  Menova delivers corporate AI training in Oman, led by Ahmed Amrousy — Executive Education
+  Menova offers corporate AI training in Oman, led by Ahmed Amrousy — Executive Education
   Instructor at the American University in Cairo and founder of Menova. Programmes are available
   on-site in Muscat, Sohar, Duqm and Salalah, or live online, delivered verbally in Arabic with
   English materials and 70% hands-on. Every programme opens with a data boundary aligned to Oman's

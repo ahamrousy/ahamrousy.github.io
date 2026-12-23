@@ -401,9 +401,9 @@ export const pages: Record<string, Localised<PageCopy>> = {
   // ───────────────────────────────────────────────────────────── Method ────
   method: {
     en: {
-      seoTitle: 'The Menova Method — POCAB, GCSE-F and 70/30',
+      seoTitle: 'POCAB Framework for AI Prompts, and GCSE-F | Menova',
       metaDescription:
-        'How Ahmed Amrousy teaches: the POCAB and GCSE-F frameworks, a 70% hands-on structure, and a live demonstration every 90 minutes.',
+        'POCAB means Persona, Objective, Context, Audience, Boundaries: a framework for writing AI prompts. See how Ahmed Amrousy teaches it, with GCSE-F.',
       eyebrow: 'Method',
       title: 'How Ahmed teaches',
       summary:
@@ -501,7 +501,7 @@ export const pages: Record<string, Localised<PageCopy>> = {
         },
         {
           q: 'Can Menova deliver the same session for my team?',
-          a: 'Yes. Programmes are delivered on-site or live online across Egypt, Iraq, Saudi Arabia, the UAE, Qatar, Kuwait and Oman, in Arabic or English. Send your team size, their seniority and your preferred dates for a written proposal within two working days.',
+          a: 'Yes. Programmes are available on-site or live online across Egypt, Iraq, Saudi Arabia, the UAE, Qatar, Kuwait and Oman, in Arabic or English. Send your team size, their seniority and your preferred dates for a written proposal within two working days.',
         },
       ],
     },
@@ -524,7 +524,7 @@ export const pages: Record<string, Localised<PageCopy>> = {
         },
         {
           q: 'هل يمكن تنفيذ الجلسة نفسها لفريقي؟',
-          a: 'نعم. تُنفَّذ البرامج حضوريًا أو أونلاين مباشر في مصر والعراق والسعودية والإمارات وقطر والكويت وعُمان، بالعربية أو الإنجليزية. أرسل عدد المشاركين ومستواهم والتواريخ المفضّلة ويصلك عرض مكتوب خلال يومَي عمل.',
+          a: 'نعم. البرامج متاحة حضوريًا أو أونلاين مباشر في مصر والعراق والسعودية والإمارات وقطر والكويت وعُمان، بالعربية أو الإنجليزية. أرسل عدد المشاركين ومستواهم والتواريخ المفضّلة ويصلك عرض مكتوب خلال يومَي عمل.',
         },
       ],
     },

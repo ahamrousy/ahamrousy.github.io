@@ -55,3 +55,20 @@ export async function pathsFor<C extends CollectionKey>(
     props: { entry, lang },
   }));
 }
+
+/**
+ * The next `count` entries after `slug`, wrapping round to the start. Taking
+ * them in a ring rather than "the first three" gives every page in a
+ * collection the same number of incoming links.
+ */
+export async function siblingsOf<C extends CollectionKey>(
+  collection: C,
+  lang: Locale,
+  slug: string,
+  count = 3,
+): Promise<Array<CollectionEntry<C> & { slug: string }>> {
+  const entries = await entriesFor(collection, lang);
+  const at = entries.findIndex((entry) => entry.slug === slug);
+  if (at === -1) return [];
+  return [...entries.slice(at + 1), ...entries.slice(0, at)].slice(0, count);
+}

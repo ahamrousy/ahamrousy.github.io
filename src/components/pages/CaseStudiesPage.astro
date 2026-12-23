@@ -75,6 +75,17 @@ const jsonLd = graph([
     </div>
   </section>
 
+  <section class="section section--tight">
+    <div class="container tag-row">
+      <a class="btn btn--ghost" href={path('training-in-action', lang)}>
+        {lang === 'ar' ? 'صور من التدريبات' : 'Photos from the sessions'}
+      </a>
+      <a class="btn btn--ghost" href={path('for-ld-teams', lang)}>
+        {lang === 'ar' ? 'دليل فرق التعلّم والتطوير' : 'Guide for L&D teams'}
+      </a>
+    </div>
+  </section>
+
   <LogoWall lang={lang} />
   <CtaBand lang={lang} />
 </BaseLayout>

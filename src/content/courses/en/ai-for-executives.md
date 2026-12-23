@@ -103,7 +103,7 @@ faqs:
       strategy and real numbers.
   - q: Is the programme available in Saudi Arabia and the UAE?
     a: >-
-      Yes. Menova delivers on-site across Egypt, Saudi Arabia and the UAE, and live online anywhere.
+      Yes. It is available on-site across Egypt, Saudi Arabia and the UAE, and live online anywhere.
   - q: What does it cost?
     a: >-
       Every programme is scoped and quoted individually against team size, seniority and city. Email
