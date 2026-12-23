@@ -236,7 +236,6 @@ and the Markdown collections.
 │   ├── pages/                     thin routes + sitemap, robots, llms, OG, PDF
 │   └── styles/global.css          the whole design system
 ├── DECISIONS.md                   what was decided and why
-├── SEO-KEYWORD-MAP.md             page → keyword → intent → CTA
 └── LAUNCH-CHECKLIST.md            what to do after the first deploy
 ```
 
@@ -267,17 +266,6 @@ to be found.
 
 It speeds up crawling. It is **not** a ranking or citation signal, and nothing should be claimed
 for it beyond discovery. To switch it off, delete the three IndexNow steps from the deploy workflow.
-
----
-
-## Audit and research files
-
-- `reports/website-aeo-geo-audit.md` — the SEO/AEO/GEO audit (25 Oct 2026), with what was verified,
-  what was researched, and what is still unknown.
-- `reports/implementation-roadmap.md` — the prioritised backlog, including the items only Ahmed can
-  do.
-- `research/` — competitor records, the question database, and a reusable AI-visibility prompt set
-  with its scoring method.
 
 ---
 

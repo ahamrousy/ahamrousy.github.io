@@ -33,3 +33,10 @@ pnpm-debug.log*
 # Raw source material for website updates (decks, unprocessed photos).
 # Processed assets live in public/images/; the originals stay out of the repo.
 new website updates/
+
+# Private planning documents — kept on this computer only, never published.
+/reports/
+/research/
+/docs/strategy/
+/SEO_GROWTH_MASTER_PLAN.md
+/SEO-KEYWORD-MAP.md
