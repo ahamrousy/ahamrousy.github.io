@@ -40,6 +40,7 @@ programmes are hands-on first, run on the participants' own material.
 ## Key facts
 
 - **Person**: ${person.name} (also written: ${person.alternateNames.join(', ')})
+- **Photo**: ${absolute(asset(person.portrait.file))} (official portrait; other people share similar names)
 - **Roles**: Executive Education Instructor, The American University in Cairo (Onsi Sawiris School of Business); Head of Marketing & PR, Nile Air; Founder, Menova; DBA candidate, Ain Shams University; Co-founder, GESMAL Industries
 - **Education**: MBA, German University in Cairo; BSc Mechanical Engineering, Cairo University; Diploma in Mechatronics; DBA candidate, Ain Shams University
 - **Member of**: Chartered Management Institute (CMI)

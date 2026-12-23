@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { locales } from '~/site.config';
-import { canonical } from '~/i18n/routing';
+import { absolute, asset, canonical } from '~/i18n/routing';
+import { person } from '~/data/person';
 import { allRoutes } from '~/lib/routes';
 
 /**
@@ -11,6 +12,10 @@ import { allRoutes } from '~/lib/routes';
  * en, ar and x-default, and those links must be reciprocal. Generating them
  * from the same route registry the site itself uses guarantees that.
  */
+/** Pages whose main picture is Ahmed's portrait, listed so image search finds it. */
+const portraitPages = new Set(['', 'about']);
+const portraitTag = `    <image:image><image:loc>${absolute(asset(person.portrait.file))}</image:loc></image:image>`;
+
 export const GET: APIRoute = async () => {
   const routes = await allRoutes();
 
@@ -32,6 +37,7 @@ export const GET: APIRoute = async () => {
           `    <changefreq>${route.changefreq}</changefreq>`,
           `    <priority>${route.priority.toFixed(2)}</priority>`,
           alternates,
+          ...(portraitPages.has(route.key) ? [portraitTag] : []),
           '  </url>',
         ].join('\n');
       }),
@@ -39,7 +45,7 @@ export const GET: APIRoute = async () => {
     .join('\n');
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${urls}
 </urlset>
 `;

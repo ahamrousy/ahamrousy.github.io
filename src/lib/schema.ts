@@ -1,6 +1,7 @@
 import { SITE_URL, brand, contact, type Locale } from '~/site.config';
 import { person } from '~/data/person';
 import { absolute, asset, path } from '~/i18n/routing';
+import { ogImagePath } from '~/lib/og';
 
 /**
  * JSON-LD builders.
@@ -21,6 +22,7 @@ import { absolute, asset, path } from '~/i18n/routing';
 export const PERSON_ID = `${SITE_URL}/#ahmed-amrousy`;
 export const ORG_ID = `${SITE_URL}/#menova`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
+export const PORTRAIT_ID = `${SITE_URL}/#ahmed-amrousy-portrait`;
 
 type Json = Record<string, unknown>;
 
@@ -76,7 +78,18 @@ export function personSchema(lang: Locale): Json {
       lang === 'ar' ? 'مؤسس مِنوفا' : 'Founder, Menova',
     ],
     url: absolute(path('about', lang)),
-    image: absolute(asset('images/ahmed-amrousy-headshot.webp')),
+    // Several people share this name, so the photo carries its own caption
+    // instead of being a bare URL.
+    image: {
+      '@type': 'ImageObject',
+      '@id': PORTRAIT_ID,
+      url: absolute(asset(person.portrait.file)),
+      contentUrl: absolute(asset(person.portrait.file)),
+      width: person.portrait.width,
+      height: person.portrait.height,
+      caption: person.portrait.alt[lang],
+      encodingFormat: 'image/jpeg',
+    },
     email: `mailto:${contact.email}`,
     telephone: `+${contact.whatsappNumber}`,
     knowsLanguage: [
@@ -151,7 +164,7 @@ export function organizationSchema(lang: Locale): Json {
         : 'Menova is a corporate AI training practice in Cairo, founded and led by Ahmed Amrousy. It offers programmes to leadership teams and departments in Egypt, Iraq, Saudi Arabia, the UAE, Qatar, Kuwait and Oman, on using generative AI in their own work, in Arabic or English.',
     url: absolute(path('', lang)),
     logo: absolute(asset('images/menova-logo.png')),
-    image: absolute(asset('og/home.png')),
+    image: absolute(asset(ogImagePath('', lang))),
     email: `mailto:${contact.email}`,
     founder: { '@id': PERSON_ID },
     employee: { '@id': PERSON_ID },
@@ -325,7 +338,7 @@ export function articleSchema(article: ArticleSchemaInput, lang: Locale): Json {
     author: { '@id': PERSON_ID },
     publisher: { '@id': ORG_ID },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
-    image: absolute(asset(`og/insights-${article.slug}.png`)),
+    image: absolute(asset(ogImagePath(`insights/${article.slug}`, lang))),
   };
 }
 
@@ -355,7 +368,7 @@ export function caseStudySchema(study: CaseStudySchemaInput, lang: Locale): Json
     publisher: { '@id': ORG_ID },
     about: { '@type': 'Organization', name: study.client },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
-    image: absolute(asset(`og/case-studies-${study.slug}.png`)),
+    image: absolute(asset(ogImagePath(`case-studies/${study.slug}`, lang))),
   };
 }
 
@@ -410,6 +423,7 @@ export function profilePageSchema(lang: Locale, updated: Date): Json {
     isPartOf: { '@id': WEBSITE_ID },
     mainEntity: { '@id': PERSON_ID },
     about: { '@id': PERSON_ID },
+    primaryImageOfPage: { '@id': PORTRAIT_ID },
     publisher: { '@id': ORG_ID },
   };
 }

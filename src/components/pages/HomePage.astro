@@ -21,6 +21,7 @@ import CourseCard from '~/components/CourseCard.astro';
 import LogoWall from '~/components/LogoWall.astro';
 import Faq from '~/components/Faq.astro';
 import CtaBand from '~/components/CtaBand.astro';
+import Portrait from '~/components/Portrait.astro';
 
 interface Props {
   lang: Locale;
@@ -92,14 +93,7 @@ const jsonLd = graph([
         </p>
       </div>
       <div class="hero__side">
-        <img
-          class="hero__portrait"
-          src={asset('images/ahmed-amrousy-headshot.webp')}
-          alt={`${person.name} — ${person.jobTitle[lang]}`}
-          width="640"
-          height="800"
-          decoding="async"
-        />
+        <Portrait lang={lang} />
         {/* Official AUC Executive Education instructor badges. */}
         <div class="hero__badges" aria-label={lang === 'ar' ? 'شارات التدريس بالجامعة الأمريكية' : 'AUC teaching badges'}>
           {badges.map((badge) => (

@@ -27,6 +27,16 @@ export const person = {
     'الدكتور أحمد عمروسي',
   ],
   honorificPrefix: 'Eng.',
+  /** One file and one description for every place that names Ahmed's photo. */
+  portrait: {
+    file: 'images/ahmed-amrousy-headshot.jpg',
+    width: 640,
+    height: 800,
+    alt: {
+      en: 'Eng. Ahmed Amrousy, corporate AI trainer in Egypt and founder of Menova',
+      ar: 'م. أحمد عمروسي، مدرب الذكاء الاصطناعي للشركات في مصر ومؤسس مِنوفا',
+    },
+  },
   jobTitle: {
     en: 'Head of Marketing & PR, Nile Air · Executive Education Instructor, AUC · Founder, Menova',
     ar: 'مدير التسويق والعلاقات العامة في نايل إير · محاضر التعليم التنفيذي بالجامعة الأمريكية بالقاهرة · مؤسس مِنوفا',

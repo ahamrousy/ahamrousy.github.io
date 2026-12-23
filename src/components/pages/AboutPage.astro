@@ -21,6 +21,7 @@ import PageHeader from '~/components/PageHeader.astro';
 import LogoWall from '~/components/LogoWall.astro';
 import Faq from '~/components/Faq.astro';
 import CtaBand from '~/components/CtaBand.astro';
+import Portrait from '~/components/Portrait.astro';
 
 interface Props {
   lang: Locale;
@@ -98,15 +99,7 @@ const inAction = [
         </div>
       </div>
       <aside>
-        <img
-          class="hero__portrait"
-          src={asset('images/ahmed-amrousy-headshot.webp')}
-          alt={`${person.name} — ${person.jobTitle[lang]}`}
-          width="640"
-          height="800"
-          loading="lazy"
-          decoding="async"
-        />
+        <Portrait lang={lang} loading="lazy" />
         <p style="margin-block-start:1rem">
           <a class="btn btn--secondary" href={asset('downloads/ahmed-amrousy-profile.pdf')} download>
             {t('cta.download')}

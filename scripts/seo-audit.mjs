@@ -188,7 +188,12 @@ const pages = await pool(urls, async (url) => {
   // GEO: visible FAQ answers (not script-injected)
   const faqCount = (body.match(/<details class="faq__item"/g) ?? []).length;
 
-  return { url, title, description, types, ogImage, faqCount, ledeLength: lede.length };
+  // Every image URL named in the JSON-LD on this site, checked in section 4.
+  const schemaImages = [...body.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].flatMap((m) =>
+    [...m[1].matchAll(/"(?:image|logo|url|contentUrl)":"([^"]+\.(?:png|jpe?g|webp))"/g)].map((hit) => hit[1]),
+  );
+
+  return { url, title, description, types, schemaImages, ogImage, faqCount, ledeLength: lede.length };
 });
 
 const ok = pages.filter(Boolean);
@@ -214,6 +219,16 @@ const ogResults = await pool(ogUrls, async (u) => ({ u, status: (await fetch(u.r
 const brokenOg = ogResults.filter((r) => r.status !== 200);
 for (const r of brokenOg) fail(r.u, `og:image returned ${r.status}`);
 
+// The same for images named only in structured data, which no browser requests
+// and so nobody notices when they 404.
+const schemaImageUrls = [...new Set(ok.flatMap((p) => p.schemaImages))].filter((u) => u.startsWith(SITE_URL));
+const schemaImageResults = await pool(schemaImageUrls, async (u) => ({
+  u,
+  status: (await fetch(u.replace(SITE_URL, BASE), { method: 'HEAD' })).status,
+}));
+const brokenSchemaImages = schemaImageResults.filter((r) => r.status !== 200);
+for (const r of brokenSchemaImages) fail(r.u, `structured-data image returned ${r.status}`);
+
 // ── 5. Report ──────────────────────────────────────────────────────────────
 const typeCount = {};
 for (const p of ok) for (const t of p.types) typeCount[t] = (typeCount[t] ?? 0) + 1;
@@ -223,6 +238,7 @@ console.log(`  Pages audited          ${ok.length} / ${urls.length}`);
 console.log(`  Unique titles          ${seenTitles.size}`);
 console.log(`  Unique descriptions    ${seenDescriptions.size}`);
 console.log(`  OG images resolving    ${ogUrls.length - brokenOg.length} / ${ogUrls.length}`);
+console.log(`  Schema images resolving ${schemaImageUrls.length - brokenSchemaImages.length} / ${schemaImageUrls.length}`);
 console.log(`  Pages with FAQ blocks  ${ok.filter((p) => p.faqCount > 0).length}`);
 console.log(`  Total FAQ Q&As         ${ok.reduce((sum, p) => sum + p.faqCount, 0)}`);
 

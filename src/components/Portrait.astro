@@ -1,0 +1,29 @@
+---
+import type { Locale } from '~/site.config';
+import { asset } from '~/i18n/routing';
+import { person } from '~/data/person';
+
+/**
+ * Ahmed's portrait. The <img> itself is the JPEG because that is the URL image
+ * crawlers record, and it has to be the same file the Person schema and the
+ * sitemap name. Browsers still download the smaller WebP.
+ */
+interface Props {
+  lang: Locale;
+  loading?: 'lazy' | 'eager';
+}
+const { lang, loading } = Astro.props;
+---
+
+<picture>
+  <source srcset={asset('images/ahmed-amrousy-headshot.webp')} type="image/webp" />
+  <img
+    class="hero__portrait"
+    src={asset(person.portrait.file)}
+    alt={person.portrait.alt[lang]}
+    width={person.portrait.width}
+    height={person.portrait.height}
+    loading={loading}
+    decoding="async"
+  />
+</picture>
