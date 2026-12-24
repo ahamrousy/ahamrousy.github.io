@@ -15,7 +15,7 @@ summary: >-
   six four-hour sessions with a final project delivery. It takes an entrepreneur from mastering
   the top AI tools through strategy, professional branding, no-code solutions and automation, and
   ends with each participant pitching their own business project to the class.
-updated: 2026-08-27
+updated: 2026-12-23
 order: 7
 duration: 24 hours — six sessions of four hours, with a final project
 durationISO: PT24H
@@ -87,9 +87,9 @@ faqs:
       delivery where every participant pitches their business idea to the class.
   - q: What will I actually build during the course?
     a: >-
-      Your own business project, developed across the six sessions — from strategy and
-      professional branding through data-driven answers, simple no-code apps and AI helpers that
-      automate your daily work — and pitched live in the final session.
+      Your own business project. It develops across the six sessions, from strategy and professional
+      branding to data-driven answers, simple no-code apps and AI helpers that automate your daily
+      work. You pitch it live in the final session.
   - q: Do I need to know how to code?
     a: >-
       No. Session four covers turning data into answers and building simple apps entirely without

@@ -20,6 +20,7 @@ import CourseCard from '~/components/CourseCard.astro';
 import Faq from '~/components/Faq.astro';
 import CtaBand from '~/components/CtaBand.astro';
 import LogoWall from '~/components/LogoWall.astro';
+import RelatedLinks from '~/components/RelatedLinks.astro';
 
 interface Props {
   lang: Locale;
@@ -35,6 +36,9 @@ const allCourses = await entriesFor('courses', lang);
 const featured = d.featuredCourses
   .map((courseSlug) => allCourses.find((course) => course.slug === courseSlug))
   .filter((course): course is (typeof allCourses)[number] => Boolean(course));
+
+// Every documented engagement took place in Egypt, so only that page lists them.
+const localCases = d.countryCode === 'EG' ? await entriesFor('caseStudies', lang) : [];
 
 const otherRegions = (await entriesFor('geo', lang)).filter((item) => item.slug !== slug);
 
@@ -159,6 +163,16 @@ const jsonLd = graph([
       </p>
     </div>
   </section>
+
+  <RelatedLinks
+    id="geo-cases"
+    heading={lang === 'ar' ? `مشروعات منفَّذة في ${d.region}` : `Engagements delivered in ${d.region}`}
+    links={localCases.map((item) => ({
+      href: path(`case-studies/${item.slug}`, lang),
+      label: item.data.title,
+      note: item.data.client,
+    }))}
+  />
 
   <LogoWall lang={lang} />
 

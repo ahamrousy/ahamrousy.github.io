@@ -9,16 +9,16 @@ secondaryKeywords:
   - AI courses Egypt
   - AI course Cairo
   - AI training for executives Egypt
-  - AI trainer Egypt
+  - corporate training Alexandria
   - كورس ذكاء اصطناعي مصر
 summary: >-
   Menova delivers corporate AI training in Egypt from Cairo, led by Ahmed Amrousy — Executive
   Education Instructor at the American University in Cairo and Head of Marketing & PR at Nile Air.
   Programmes are delivered on-site at the client's offices anywhere in Egypt, verbally in Arabic
-  with English materials, and are 70% hands-on. Recent Egyptian clients include Kahraba (the
-  Egypt's largest private-sector power company), companies affiliated with the Engineering Export Council
+  with English materials, and are 70% hands-on. Recent Egyptian clients include Kahraba
+  (Egypt's largest private-sector power company), companies affiliated with the Engineering Export Council
   of Egypt, and Cairo University's Faculty of Economics and Political Science.
-updated: 2026-10-25
+updated: 2026-12-23
 order: 1
 cities:
   - Cairo
@@ -69,14 +69,20 @@ faqs:
       On-site at the client's offices anywhere in Egypt — Cairo, Giza, the New Administrative
       Capital, Alexandria — and at offsite venues in Ain Sokhna and on the North Coast. Live online
       delivery is also available.
+  - q: Do you offer corporate training in Alexandria?
+    a: >-
+      Yes. Every programme is available on-site at your offices in Alexandria, in Arabic or English,
+      with the same content and the same trainer as in Cairo. Travel is quoted as a separate line,
+      at cost. Two consecutive days usually work better than split sessions, because they need one
+      trip.
   - q: Which Egyptian organisations have you trained?
     a: >-
-      Recent Egyptian engagements include Kahraba, Egypt's largest private-sector power generation and distribution company,
-      where 65 executives were trained across three runs of a 16-hour workshop rated 4.8/5, followed by a
-      separate advanced session for the CEO and nine senior managers; a two-day AI for Business
-      Strategy workshop for companies affiliated with the Engineering Export Council of Egypt; and
-      faculty at Cairo University's Faculty of Economics and Political Science, in partnership with
-      Logic Consulting.
+      Kahraba, Orange Egypt, member companies of the Engineering Export Council of Egypt, and Cairo
+      University faculty are among them. At Kahraba, Egypt's largest private-sector power generation
+      and distribution company, 65 executives took a 16-hour workshop across three runs, rated
+      4.8/5, and the CEO and nine senior managers then took a separate advanced session. The Cairo
+      University programme was run with Logic Consulting. Each engagement has its own case study on
+      this site.
   - q: How much does corporate AI training cost in Egypt?
     a: >-
       Pricing is per programme and depends on team size, seniority, duration and location. Send the
@@ -94,11 +100,11 @@ faqs:
       Where a team does have technical people, they are usually put to work helping the rest.
   - q: What happens to our documents and data during the training?
     a: >-
-      The first session of every programme sets the boundary before any tool is opened: what may be
-      pasted into a general-purpose tool, what must have identifying details removed first, and what
-      must never leave the organisation. Exercises can run on anonymised versions of real documents,
-      so the work is realistic without the identity travelling. Any confidentiality undertaking or
-      retention arrangement you need is agreed in writing before delivery.
+      It stays under your control. The first session of every programme sets the boundary before any
+      tool is opened: what may be pasted into a general-purpose tool, what must have identifying
+      details removed first, and what must never leave the organisation. Exercises can run on
+      anonymised versions of real documents. Any confidentiality undertaking or retention
+      arrangement you need is agreed in writing before delivery.
 ---
 
 ## Trained in Egypt, for Egyptian organisations
@@ -111,6 +117,14 @@ programmes in Greater Cairo.
 Ahmed Amrousy has spent 25 years inside Egyptian industry — currently at Nile Air, and before
 that at Electrolux, Samsung, Cadbury Egypt and Nahdet Misr. He teaches at the American University in
 Cairo and is completing a DBA at Ain Shams University.
+
+## Corporate training in Alexandria and outside Cairo
+
+Companies in Alexandria, including those in Borg El Arab, do not need to send a team to Cairo. Ahmed
+comes to your offices, and the exercises run on your own documents there. Only two things differ from
+a Cairo programme: travel is quoted separately at cost, and consecutive days make more sense than
+half-days spread over weeks. The same applies to the Delta, the Canal cities and Upper Egypt. Live
+online delivery is there for teams spread across several sites.
 
 ## Sectors served in Egypt
 

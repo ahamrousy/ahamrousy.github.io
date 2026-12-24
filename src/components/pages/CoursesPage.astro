@@ -27,7 +27,7 @@ const jsonLd = graph([
   organizationSchema(lang),
   breadcrumbSchema([...crumbs, { name: c.title, key: 'courses' }], lang),
   faqSchema(c.faqs ?? []),
-  // An ItemList of the catalogue helps engines enumerate the six programmes
+  // An ItemList of the catalogue helps engines enumerate the programmes
   // as a set rather than treating each page as unrelated.
   {
     '@type': 'ItemList',
@@ -44,7 +44,7 @@ const jsonLd = graph([
 
 <BaseLayout lang={lang} routeKey="courses" title={c.seoTitle} description={c.metaDescription} jsonLd={jsonLd}>
   <Breadcrumbs lang={lang} crumbs={crumbs} current={c.title} />
-  <PageHeader lang={lang} eyebrow={c.eyebrow} title={c.title} summary={c.summary} updated={new Date('2026-08-24')} />
+  <PageHeader lang={lang} eyebrow={c.eyebrow} title={c.title} summary={c.summary} updated={new Date('2026-12-23')} />
 
   <section class="section section--tight" aria-labelledby="courses-list">
     <div class="container">

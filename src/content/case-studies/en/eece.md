@@ -10,7 +10,6 @@ metaDescription: A two-day AI for Business Strategy workshop for Engineering Exp
 primaryKeyword: AI training Egyptian exporters
 secondaryKeywords:
   - Engineering Export Council of Egypt training
-  - AI business strategy workshop Egypt
   - SOSTAC workshop
   - export strategy AI Egypt
 summary: >-
@@ -20,7 +19,7 @@ summary: >-
   Forces, a weighted competitor scorecard and customer 5W+H — to a written three-year Winning
   Aspiration; day two locked strategy, tactics with an export track including INCOTERMS, a 90-day
   roadmap with RACI, and a balanced scorecard, closing with an AI-assisted executive strategy deck.
-updated: 2026-08-27
+updated: 2026-12-23
 order: 7
 photos:
   - src: images/case-studies/eece.webp
@@ -53,7 +52,8 @@ todos:
 
 ## Strategy work, not a tools tour
 
-This engagement was the AI for Business Strategy workshop in its full form: two eight-hour days
+This engagement was the [16-hour AI for Business Strategy
+workshop](/courses/ai-for-business-strategy/) in its full form: two eight-hour days
 that end with a written strategy, not a reading list. AI did the analytical heavy lifting —
 research, synthesis, scenario drafting — while the executives did the one thing AI cannot do:
 choose.

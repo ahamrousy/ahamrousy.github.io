@@ -14,9 +14,9 @@ summary: >-
   AI for Business is the foundation programme from Menova, taught by Ahmed Amrousy — Executive
   Education Instructor at the American University in Cairo and Head of Marketing & PR at Nile Air.
   It gives non-technical corporate teams one repeatable method for putting generative AI to work on
-  real tasks, and it is 70% hands-on. Sessions run on-site in Egypt, Saudi Arabia and the UAE, or
+  real tasks, and it is 70% hands-on. It is available on-site in Egypt, Saudi Arabia and the UAE, or
   live online, delivered verbally in Arabic with English slides.
-updated: 2026-08-24
+updated: 2026-12-23
 order: 1
 duration: 16 hours across two days
 durationISO: PT16H

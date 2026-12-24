@@ -16,7 +16,7 @@ summary: >-
   firms with operations in the EU now face an explicit AI-literacy obligation under Article 4 of the
   EU AI Act, applicable since 2 February 2025.
 published: 2026-11-01
-updated: 2026-11-01
+updated: 2026-12-23
 order: 7
 readingTime: 7
 relatedCourse: ai-for-business
@@ -29,16 +29,17 @@ answers:
 faqs:
   - q: What is AI literacy training?
     a: >-
-      Training that gives every employee a working understanding of generative AI — what it is good
-      at, where it fails, what data must never go into it, how to verify its output, and how to brief
-      it for their own job. It is not a technical course; nobody writes code.
+      AI literacy training gives every employee a working understanding of generative AI. It covers
+      what AI is good at, where it fails, what data must never go into it, how to verify its output,
+      and how to brief it for their own job. It is not a technical course; nobody writes code.
   - q: Is AI literacy training a legal requirement?
     a: >-
-      For organisations that provide or deploy AI systems in the European Union, yes: Article 4 of the
-      EU AI Act requires them to take measures to ensure a sufficient level of AI literacy among staff,
-      and it has applied since 2 February 2025. Egyptian and Gulf companies with EU subsidiaries,
-      clients or operations should check their exposure with counsel. Elsewhere it is not yet a legal
-      duty, but it is the cheapest control against data leakage through unapproved AI use.
+      In the European Union, yes; in Egypt and the Gulf, not yet. Article 4 of the EU AI Act
+      requires organisations that provide or deploy AI systems in the EU to ensure a sufficient
+      level of AI literacy among staff, and it has applied since 2 February 2025. Egyptian and Gulf
+      companies with EU subsidiaries, clients or operations should check their exposure with
+      counsel. Elsewhere it is still the cheapest control against data leakage through unapproved AI
+      use.
   - q: How long does AI literacy training take?
     a: >-
       A useful baseline for leadership teams is one day (8 hours). For staff who will use AI in their

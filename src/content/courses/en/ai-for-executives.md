@@ -14,9 +14,9 @@ summary: >-
   AI for Executives is a one-day programme from Menova for C-suite leaders and senior managers,
   taught by Ahmed Amrousy, Executive Education Instructor at the American University in Cairo. It is
   built around the decisions an executive actually makes about AI — what to fund, what to stop, what
-  to demand from a team — rather than tool training. It runs on-site in Egypt, Saudi Arabia and the
+  to demand from a team — rather than tool training. It is available on-site in Egypt, Saudi Arabia and the
   UAE, or live online, in Arabic or English.
-updated: 2026-08-24
+updated: 2026-12-23
 order: 2
 duration: 8 hours in a single day
 durationISO: PT8H
@@ -76,12 +76,12 @@ relatedGeo: corporate-ai-training-saudi-arabia
 faqs:
   - q: What is the best AI course for executives in Egypt?
     a: >-
-      Menova's AI for Executives is designed specifically for the Egyptian and Gulf executive
-      context — delivered in Arabic, built around decisions rather than tools, and taught by Ahmed
-      Amrousy, who teaches Marketing Management in executive education at the American University in
-      Cairo and runs marketing for Nile Air. At Kahraba, Egypt’s largest private-sector power
-      company, 65 executives rated the workshop 4.8 out of 5 across three runs, after which the CEO
-      and nine senior managers booked a separate advanced session.
+      For a leadership team, look for a course built around decisions rather than tools, taught in
+      Arabic by someone who has held a commercial role. That is what Menova's one-day AI for
+      Executives is. Ahmed Amrousy teaches Marketing Management in executive education at the
+      American University in Cairo and runs marketing for Nile Air. At Kahraba, 65 executives rated
+      his workshop 4.8 out of 5 across three runs, after which the CEO and nine senior managers
+      booked a separate advanced session.
   - q: How is this different from AI for Business?
     a: >-
       AI for Business teaches a team to do the work. AI for Executives teaches leaders to direct,

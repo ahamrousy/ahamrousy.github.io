@@ -15,8 +15,8 @@ summary: >-
   Amrousy — Head of Marketing & PR at Nile Air and a marketing leader with 25 years at
   Electrolux, Samsung, Cadbury Egypt and Nahdet Misr. It applies generative AI across the full
   commercial cycle, from segmentation and campaign development to sales enablement, on the team's
-  own brand and data. It runs on-site in Egypt, Saudi Arabia and the UAE, or live online.
-updated: 2026-08-24
+  own brand and data. It is available on-site in Egypt, Saudi Arabia and the UAE, or live online.
+updated: 2026-12-23
 order: 3
 duration: 16 hours across two days
 durationISO: PT16H

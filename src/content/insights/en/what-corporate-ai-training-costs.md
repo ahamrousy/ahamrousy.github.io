@@ -17,7 +17,7 @@ summary: >-
   Amrousy — Executive Education Instructor at the American University in Cairo and founder of Menova
   — explains how to read a quote, what belongs in the fee, and how to compare two proposals fairly.
 published: 2026-10-25
-updated: 2026-10-25
+updated: 2026-12-23
 order: 4
 readingTime: 7
 relatedCourse: ai-for-executives
@@ -41,10 +41,9 @@ faqs:
       you are being quoted for a presentation rather than a programme.
   - q: What is legitimately charged on top?
     a: >-
-      Travel and accommodation outside the trainer's home city, venue hire and catering if the
-      session is not held on your premises, software licences for any paid tool the team will use,
-      and professional translation if you want the written materials in a second language. These
-      should appear at cost and as distinct lines.
+      Four things: travel and accommodation outside the trainer's home city, venue hire and catering
+      if the session is not on your premises, licences for any paid tool, and professional
+      translation of the written materials. Each should appear at cost, as its own line.
   - q: Why do providers refuse to publish a price?
     a: >-
       Partly because the honest answer depends on scope, and partly because an opaque price is
@@ -53,10 +52,10 @@ faqs:
       within a couple of days is unlikely to be quick about anything else.
   - q: How do I compare two quotes that are structured differently?
     a: >-
-      Reduce both to cost per contact hour for the whole room, then adjust for three things that
-      change the value of that hour — who actually stands in the room, what proportion of the time
-      is hands-on, and whether the exercises use your own data or a generic case. A cheaper hour
-      taught by an associate on a stock case study is rarely the cheaper programme.
+      Reduce both to cost per contact hour for the whole room. Then adjust for what changes the
+      value of that hour: who actually stands in the room, how much of the time is hands-on, and
+      whether the exercises use your own data. A cheaper hour taught by an associate on a stock case
+      study is rarely the cheaper programme.
   - q: How does Menova price its programmes?
     a: >-
       Per programme, against group size, seniority, duration and city. Travel and accommodation are

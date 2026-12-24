@@ -727,8 +727,12 @@ export const pages: Record<string, Localised<PageCopy>> = {
       eyebrow: 'Courses',
       title: 'The Menova course catalogue',
       summary:
-        'Menova offers eight AI courses: AI for Business, AI for Executives, AI for Marketing & Sales, AI for Educators, AI for Automation, AI for Entrepreneurs, Data as a Strategic Asset, and the flagship 16-hour AI for Business Strategy workshop. All are taught by Ahmed Amrousy, are hands-on first, and are delivered on-site in Egypt, Saudi Arabia and the UAE or live online, in Arabic or English.',
+        'Menova offers eight AI courses: AI for Business, AI for Executives, AI for Marketing & Sales, AI for Educators, AI for Automation, AI for Entrepreneurs, Data as a Strategic Asset, and the flagship 16-hour AI for Business Strategy workshop. All are taught by Ahmed Amrousy, are hands-on first, and are available on-site in Egypt and the Gulf or live online, in Arabic or English.',
       faqs: [
+        {
+          q: 'How long are the Menova AI courses?',
+          a: 'Between 3 and 24 hours. AI for Business, Marketing & Sales, Automation and Business Strategy are 16 hours each. AI for Executives and AI for Educators are 8 hours. AI for Entrepreneurs is 24 hours over six sessions, and Data as a Strategic Asset is 3 hours.',
+        },
         {
           q: 'Which Menova course should we start with?',
           a: 'For a leadership team, AI for Executives. For a whole department, AI for Business. For a commercial team, AI for Marketing & Sales. Where the organisation needs a written AI strategy rather than capability, the 16-hour AI for Business Strategy workshop.',
@@ -748,14 +752,18 @@ export const pages: Record<string, Localised<PageCopy>> = {
       ],
     },
     ar: {
-      seoTitle: 'دورات الذكاء الاصطناعي للأعمال | مِنوفا',
+      seoTitle: 'كورسات ودورات الذكاء الاصطناعي في مصر والخليج | مِنوفا',
       metaDescription:
-        'ثمانية برامج ذكاء اصطناعي من مِنوفا (Menova): للأعمال والقيادات والتسويق والمعلمين والأتمتة وروّاد الأعمال والبيانات، وورشة الاستراتيجية 16 ساعة.',
+        'ثمانية كورسات AI من مِنوفا (Menova) في مصر والخليج: للأعمال والقيادات والتسويق والمعلمين والأتمتة وروّاد الأعمال والبيانات والاستراتيجية.',
       eyebrow: 'الدورات',
-      title: 'برامج مِنوفا التدريبية',
+      title: 'كورسات ودورات الذكاء الاصطناعي من مِنوفا',
       summary:
-        'تقدّم مِنوفا (Menova) ثمانية برامج ذكاء اصطناعي: الذكاء الاصطناعي للأعمال، وللقيادات التنفيذية، وللتسويق والمبيعات، وللمعلمين، وللأتمتة، ولروّاد الأعمال، والبيانات كأصل استراتيجي، وورشة «استراتيجية الذكاء الاصطناعي» الرئيسية ومدتها 16 ساعة. ويقدّمها جميعًا أحمد عمروسي، و70% منها تطبيق عملي، وتُنفَّذ حضوريًا في مصر والسعودية والإمارات أو أونلاين مباشر، بالعربية أو الإنجليزية.',
+        'تقدّم مِنوفا (Menova) ثمانية كورسات ذكاء اصطناعي (AI) في مصر والخليج: الذكاء الاصطناعي للأعمال، وللقيادات التنفيذية، وللتسويق والمبيعات، وللمعلمين، وللأتمتة، ولروّاد الأعمال، والبيانات كأصل استراتيجي، وورشة «استراتيجية الذكاء الاصطناعي» الرئيسية ومدتها 16 ساعة. ويقدّمها جميعًا أحمد عمروسي، و70% منها تطبيق عملي، وهي متاحة حضوريًا في مصر والخليج أو أونلاين مباشر، بالعربية أو الإنجليزية.',
       faqs: [
+        {
+          q: 'ما كورسات الـAI المتاحة في مصر من مِنوفا، وكم مدتها؟',
+          a: 'ثمانية كورسات تتراوح مدتها بين 3 و24 ساعة. «الذكاء الاصطناعي للأعمال» و«للتسويق والمبيعات» و«للأتمتة» و«استراتيجية الذكاء الاصطناعي»: 16 ساعة لكل منها. و«للقيادات التنفيذية» و«للمعلمين»: 8 ساعات. و«لروّاد الأعمال»: 24 ساعة على ست جلسات. و«البيانات كأصل استراتيجي»: 3 ساعات.',
+        },
         {
           q: 'بأي برنامج نبدأ؟',
           a: 'لفريق القيادة: «الذكاء الاصطناعي للقيادات التنفيذية». ولإدارة كاملة: «الذكاء الاصطناعي للأعمال». ولفريق تجاري: «الذكاء الاصطناعي للتسويق والمبيعات». وإذا كانت المؤسسة تحتاج استراتيجية مكتوبة لا بناء قدرة: ورشة الاستراتيجية ومدتها 16 ساعة.',

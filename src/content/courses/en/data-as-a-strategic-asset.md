@@ -15,9 +15,9 @@ summary: >-
   true about an organisation's data before any AI project can succeed. It replaces the question
   "which AI should we buy?" with "what do we know that nobody else can obtain?" — and answers it
   with a six-step Data Readiness Ladder, the two data-quality failures that decide AI outcomes,
-  and four infrastructure questions that need no servers. It runs on-site in Egypt, Saudi Arabia
+  and four infrastructure questions that need no servers. It is available on-site in Egypt, Saudi Arabia
   and the UAE, or live online.
-updated: 2026-09-01
+updated: 2026-12-23
 order: 8
 duration: 3 hours
 durationISO: PT3H

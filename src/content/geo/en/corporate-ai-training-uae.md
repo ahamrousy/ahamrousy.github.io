@@ -63,10 +63,11 @@ faqs:
       needed. AI for Marketing & Sales is the programme built for commercial teams.
   - q: What track record sits behind the UAE offering?
     a: >-
-      The same programmes, delivered in Egypt: 65 executives trained at Kahraba, Egypt's
-      largest private-sector power company, rated 4.8 out of 5 — including a dedicated advanced
-      session for the CEO and senior managers — plus a two-day strategy workshop for Engineering
-      Export Council of Egypt member companies and a faculty programme at Cairo University.
+      The same programmes, delivered in Egypt. 65 executives were trained at Kahraba, Egypt's
+      largest private-sector power company, and rated the workshop 4.8 out of 5; the CEO and nine
+      senior managers then took a separate advanced session. Menova has also run a two-day strategy
+      workshop for Engineering Export Council of Egypt member companies and a faculty programme at
+      Cairo University.
   - q: How do travel and costs work for UAE delivery?
     a: >-
       Travel and accommodation are quoted separately and charged at cost, as a distinct line in
@@ -85,11 +86,11 @@ faqs:
       Where a team does have technical people, they are usually put to work helping the rest.
   - q: What happens to our documents and data during the training?
     a: >-
-      The first session of every programme sets the boundary before any tool is opened: what may be
-      pasted into a general-purpose tool, what must have identifying details removed first, and what
-      must never leave the organisation. Exercises can run on anonymised versions of real documents,
-      so the work is realistic without the identity travelling. Any confidentiality undertaking or
-      retention arrangement you need is agreed in writing before delivery.
+      It stays under your control. The first session of every programme sets the boundary before any
+      tool is opened: what may be pasted into a general-purpose tool, what must have identifying
+      details removed first, and what must never leave the organisation. Exercises can run on
+      anonymised versions of real documents. Any confidentiality undertaking or retention
+      arrangement you need is agreed in writing before delivery.
 ---
 
 ## Built for the UAE's bilingual workplace

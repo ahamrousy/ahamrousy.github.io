@@ -14,8 +14,8 @@ summary: >-
   AI for Automation is a two-day programme from Menova for operations, finance, HR and
   administrative teams, taught by Ahmed Amrousy. It takes the recurring work a department repeats
   every week and rebuilds it as documented AI workflows the team owns and can hand over — with no
-  coding required. It runs on-site in Egypt, Saudi Arabia and the UAE, or live online.
-updated: 2026-08-24
+  coding required. It is available on-site in Egypt, Saudi Arabia and the UAE, or live online.
+updated: 2026-12-23
 order: 5
 duration: 16 hours across two days
 durationISO: PT16H

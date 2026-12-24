@@ -18,7 +18,7 @@ summary: >-
   leadership team from scattered AI activity to one written, sequenced and costed AI strategy. The
   workshop usually runs across two days and is available on-site in Egypt, Saudi Arabia and the
   UAE, or live online.
-updated: 2026-08-24
+updated: 2026-12-23
 order: 6
 flagship: true
 duration: 16 hours, usually across two days
@@ -78,7 +78,7 @@ frameworksTaught:
   - GCSE-F
   - Tree-of-thoughts
   - Expert-panel prompting
-relatedCase: kahraba
+relatedCase: eece
 relatedGeo: corporate-ai-training-saudi-arabia
 faqs:
   - q: How long is the AI for Business Strategy workshop?
@@ -116,10 +116,10 @@ faqs:
       is also available.
   - q: Is confidential strategy material safe in the workshop?
     a: >-
-      The workshop runs on the organisation's real strategic material, so a boundary session comes
-      first: what may be entered into a public AI tool, what must stay offline, and how to run
-      strategic analysis without exposing confidential data. That standard is set before any
-      exercise begins.
+      Yes, because the rules are set first. The workshop runs on the organisation's real strategic
+      material, so it opens with a boundary session: what may be entered into a public AI tool, what
+      must stay offline, and how to run strategic analysis without exposing confidential data. No
+      exercise begins before that is agreed.
   - q: How much does the workshop cost?
     a: >-
       The flagship workshop is scoped per organisation. Email ahmed@ahmedamrousy.com with your
